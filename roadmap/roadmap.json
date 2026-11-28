@@ -348,7 +348,7 @@
    "name": "Match report",
    "line": "Pass maps, defensive maps and the full match report, first on a second screen, later in the game.",
    "system": "Match stats",
-   "stage": "future",
+   "stage": "design",
    "chip": null,
    "leads": []
   },
