@@ -333,7 +333,7 @@
    "name": "Running data",
    "line": "Distance, sprints and heatmaps, per 90 minutes.",
    "system": "Match stats",
-   "stage": "design",
+   "stage": "dev",
    "chip": null,
    "leads": []
   },
@@ -487,14 +487,6 @@
    "system": "Foundation",
    "stage": "released",
    "chip": null,
-   "leads": []
-  },
-  {
-   "name": "RFP on Football Life 27",
-   "line": "Every RFP Lab 1 feature running on SP Football Life 2027, with Football Life's own screens restyled to match RFP.",
-   "system": "Foundation",
-   "stage": "dev",
-   "chip": "testing",
    "leads": []
   },
   {
