@@ -14,9 +14,42 @@
   "Lower divisions",
   "Match stats",
   "Foundation",
-  "Transfers & scouting"
+  "Transfers & scouting",
+  "Match AI & simulation"
  ],
  "features": [
+  {
+   "name": "Boards that steer AI transfers",
+   "line": "Each AI club buys, sells, loans and renews the way its board wants.",
+   "system": "Boards",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": []
+  },
+  {
+   "name": "MATCHDAY pages",
+   "line": "Next match with both crests and form; fixtures as a season list and a month calendar; competitions with league tables, cup rounds and the 36-club Champions League league phase; top scorers per competition.",
+   "system": "Menus & home",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": []
+  },
+  {
+   "name": "SQUAD page",
+   "line": "Your squad on one page with status chips and starters; views on L2 / R2 (contract end and more), position filter on L1 / R1; tiles to Squad List, Game Plan, Player Status and Training.",
+   "system": "Menus & home",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": []
+  },
+  {
+   "name": "Tactics Board",
+   "line": "Your saved game plans with their starting XI; flick the right stick to switch the plan your club uses.",
+   "system": "Menus & home",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": []
+  },
   {
    "name": "RFP start and loading screens",
    "line": "A clean full-screen title screen and RFP wallpapers on the way to the menu.",
@@ -237,7 +270,7 @@
    "name": "Reputation, TV money and sponsors",
    "line": "Leagues and clubs ranked by results; broadcast, prize and sponsorship money follow the rank, split by real league models.",
    "system": "Club economy",
-   "stage": "future",
+   "stage": "design",
    "chip": null,
    "leads": []
   },
@@ -263,14 +296,6 @@
    "system": "Boards",
    "stage": "future",
    "chip": null,
-   "leads": []
-  },
-  {
-   "name": "Boards that steer AI transfers",
-   "line": "Each AI club buys, sells, loans and renews the way its board wants.",
-   "system": "Boards",
-   "stage": "dev",
-   "chip": "testing",
    "leads": []
   },
   {
@@ -317,7 +342,7 @@
    "name": "Referees, cards and suspensions",
    "line": "Fouls, cards and bans that behave like real football, simulated matches included.",
    "system": "Referees",
-   "stage": "next",
+   "stage": "dev",
    "chip": null,
    "leads": []
   },
@@ -381,7 +406,7 @@
    "name": "Every Master League screen in the RFP look",
    "line": "Squad, transfer, club and settings screens restyled to match the RFP home.",
    "system": "Menus & home",
-   "stage": "next",
+   "stage": "design",
    "chip": null,
    "leads": []
   },
@@ -506,6 +531,134 @@
    "leads": []
   },
   {
+   "name": "Player Profile",
+   "line": "One profile screen for any player: header, career history, values and what your scouts know.",
+   "system": "Menus & home",
+   "stage": "future",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Native CLUB screens",
+   "line": "Finances, budget meeting, facilities and reputation as real game screens.",
+   "system": "Club economy",
+   "stage": "design",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Smarter calendar",
+   "line": "Master League advances until something needs you: your matches, decisions waiting for an answer and big events, and at least every 3 days.",
+   "system": "Foundation",
+   "stage": "future",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "You can be sacked any day",
+   "line": "Your board can sack you on any date; the vanilla dismissal scenes are gone and job offers arrive within days.",
+   "system": "Boards",
+   "stage": "future",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Coaches move between clubs",
+   "line": "Coaches are hired and sacked across the league, not only at your club.",
+   "system": "Boards",
+   "stage": "future",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Negotiations that take time",
+   "line": "Replies come at the pace of the other club's board and urgency; counter-offers, walk-aways, rival bids and deadline-day pressure.",
+   "system": "Transfers & scouting",
+   "stage": "design",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Talent score",
+   "line": "One score per player in words, judged on what he does in his position, in place of OVR.",
+   "system": "Player ratings",
+   "stage": "future",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Promotion to the first team",
+   "line": "Academy players earn a professional contract and a first-team place.",
+   "system": "Academy",
+   "stage": "future",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Training drives senior growth",
+   "line": "First-team players improve and decline through training, matches and age, for every club.",
+   "system": "Academy",
+   "stage": "future",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Player archetypes and subtypes",
+   "line": "34 archetypes and 94 subtypes, each with its own behaviour on and off the ball, for every player.",
+   "system": "Playing styles",
+   "stage": "dev",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Smarter on-ball decisions",
+   "line": "Players choose passes and runs more like real footballers.",
+   "system": "Match AI & simulation",
+   "stage": "dev",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Opponents with a tactical identity",
+   "line": "AI managers set up and change their tactics like real coaches.",
+   "system": "Match AI & simulation",
+   "stage": "future",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Realistic simulated results",
+   "line": "RFP's own result model for simulated matches, yours and AI fixtures, measured against real leagues.",
+   "system": "Match AI & simulation",
+   "stage": "dev",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "New animations",
+   "line": "Gameplay motions replaced and added from broadcast footage.",
+   "system": "Match AI & simulation",
+   "stage": "design",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Better match ratings",
+   "line": "Match ratings reworked, and AI players rated every match too.",
+   "system": "Match stats",
+   "stage": "dev",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "No Master League cutscenes",
+   "line": "Board, press, signing and sacking cutscenes skipped, with their effect on your career kept.",
+   "system": "Menus & home",
+   "stage": "design",
+   "chip": null,
+   "leads": []
+  },
+  {
    "name": "How the game grows young players",
    "line": "When youngsters improve in the base game, by how much, and where that can be replaced.",
    "system": "Academy",
@@ -561,7 +714,7 @@
    "name": "How the game builds a face",
    "line": "How a player's face is shaped and stored, so new faces can be generated for regens.",
    "system": "Regens",
-   "stage": "researched",
+   "stage": "research",
    "chip": null,
    "leads": [
     "A unique 3D face for every regen"
@@ -757,7 +910,7 @@
    "name": "How real clubs scout",
    "line": "Scouting departments, assignments and reports at real clubs, as the model for RFP's scouting.",
    "system": "Transfers & scouting",
-   "stage": "researched",
+   "stage": "research",
    "chip": null,
    "leads": [
     "Recruitment, scouting and talks screens"
