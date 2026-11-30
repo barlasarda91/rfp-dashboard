@@ -68,6 +68,22 @@ body { background: var(--ground); color: var(--chalk); font: 400 15px/1.5 var(--
 .card h3 { margin: 0; font: 700 18.5px/1.1 var(--display); text-wrap: balance; }
 .card p { margin: 0; font-size: 13.5px; line-height: 1.45; color: var(--muted); overflow-wrap: break-word; }
 .chip { align-self: flex-start; margin-top: 4px; font: 500 10.5px/1.25 var(--mono); letter-spacing: .05em; text-transform: uppercase; padding: 5px 8px; color: var(--c); border: 1px solid var(--c); }
+.cardfoot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 4px; }
+.cardfoot .chip { margin-top: 0; }
+.want { display: inline-flex; align-items: center; gap: 6px; font: 500 10.5px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--chalk); background: transparent; border: 1px solid var(--line); padding: 5px 8px; cursor: pointer; }
+.want:hover { border-color: var(--chalk); }
+.want:focus-visible { outline: 2px solid var(--now); outline-offset: 2px; }
+.want .wn { color: var(--muted); font-variant-numeric: tabular-nums; }
+.want.on { background: var(--chalk); color: var(--plate-ink); border-color: var(--chalk); cursor: default; }
+.want.on .wn { color: var(--plate-ink); }
+.talk { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 0 0 22px; padding: 12px 14px; border: 1px solid var(--line); background: var(--tile); }
+.talk p { margin: 0; flex: 1 1 280px; font-size: 13.5px; color: var(--muted); }
+.talk p b { color: var(--chalk); font-weight: 600; }
+.tbtn { display: inline-block; font: 600 13px/1 var(--body); color: var(--plate-ink); background: var(--chalk); padding: 9px 14px; text-decoration: none; transform: skewX(var(--slant)); }
+.tbtn > span { display: inline-block; transform: skewX(calc(var(--slant) * -1)); }
+.tbtn.ghost { background: transparent; color: var(--chalk); border: 1px solid var(--line); }
+.tbtn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+.tbtn:focus-visible { outline: 2px solid var(--now); outline-offset: 2px; }
 .more { align-self: flex-start; font: 600 13px/1 var(--body); color: var(--chalk); background: transparent; border: 1px solid var(--line); padding: 9px 12px; cursor: pointer; }
 .more:hover { border-color: var(--c); }
 .more:focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
@@ -111,6 +127,7 @@ body { background: var(--ground); color: var(--chalk); font: 400 15px/1.5 var(--
   </header>
 
   <nav class="filters" id="filters" aria-label="Filter by system"></nav>
+  <div class="talk" id="talk"></div>
   <main class="board" id="board" aria-live="polite"></main>
 
   <footer class="foot">
@@ -133,7 +150,27 @@ body { background: var(--ground); color: var(--chalk); font: 400 15px/1.5 var(--
     { id: "next", title: "Next", sub: "Starts when the current work lands." }
   ];
   const CHIP = { testing: "In testing" };
-  const KEY = "rfp_roadmap_v1";
+  const KEY = "rfp_roadmap_v1", VKEY = "rfp_roadmap_votes_v1";
+  /* "Want this" votes (v0.5): one per card per browser (localStorage); counts live at Abacus, key want-<id>;
+     the scheduled refresh copies the counts into roadmap.json, the page adds this browser's own vote at once. */
+  const WANT_STAGES = new Set(["future", "next", "design", "dev"]);
+  const ABACUS = "https://abacus.jasoncameron.dev", VNS = "rfp-lab-roadmap";
+  let voted = {};
+  try { voted = JSON.parse(localStorage.getItem(VKEY) || "{}") || {}; } catch (e) {}
+  const wantable = f => WANT_STAGES.has(f.stage) && typeof f.id === "string";
+  const wantN = f => Math.max(f.votes || 0, voted[f.id] || 0);
+  function wantBtn(f) {
+    if (!wantable(f)) return "";
+    const on = f.id in voted, n = wantN(f);
+    return `<button class="want${on ? " on" : ""}" type="button" data-want="${esc(f.id)}" aria-pressed="${on}" title="${on ? "You want this" : "Vote for this feature"}">${on ? "Wanted" : "Want this"}<span class="wn">${n}</span></button>`;
+  }
+  function talk() {
+    const L = DATA.links || {}, c = L.comments, s = L.suggest;
+    const a = (u, label, ghost) => u ? `<a class="tbtn${ghost ? " ghost" : ""}" href="${esc(u)}" target="_blank" rel="noopener"><span>${label}</span></a>`
+                                    : `<span class="tbtn${ghost ? " ghost" : ""}" aria-disabled="true"><span>${label}</span></span>`;
+    document.getElementById("talk").innerHTML = `<p><b>Tell us what you want.</b> Vote for the features you want most, then comment or suggest new ones on our Discord.${c || s ? "" : " Discord opens soon."}</p>${a(c, "Comments", false)}${a(s, "Suggest a feature", true)}`;
+  }
+  function save() { try { localStorage.setItem(VKEY, JSON.stringify(voted)); } catch (e) {} }
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const LIMIT = 6;
   let DATA = null, sys = "all";
@@ -171,7 +208,7 @@ body { background: var(--ground); color: var(--chalk); font: 400 15px/1.5 var(--
           <h3>${esc(f.name)}</h3>
           <p>${esc(f.line)}</p>
           ${f.leads && f.leads.length ? `<div class="leads"><b>Leads to</b>${f.leads.map(esc).join(" · ")}</div>` : ""}
-          ${CHIP[f.chip] ? `<span class="chip">${CHIP[f.chip]}</span>` : ""}
+          ${CHIP[f.chip] || wantable(f) ? `<div class="cardfoot">${CHIP[f.chip] ? `<span class="chip">${CHIP[f.chip]}</span>` : ""}${wantBtn(f)}</div>` : ""}
         </article>`).join("") + more : `<div class="empty">${st.id === "released" ? "Nothing released yet. The first free build is on its way." : "Nothing here for this system yet."}</div>`;
       return `<section class="stage s-${st.id}" aria-labelledby="h-${st.id}">
         <div class="shead"><h2 id="h-${st.id}">${st.title}<span class="n">${rows.length}</span></h2><p>${st.sub}</p></div>
@@ -180,9 +217,19 @@ body { background: var(--ground); color: var(--chalk); font: 400 15px/1.5 var(--
     }).join("");
   }
 
-  function render() { filters(); board(); document.getElementById("updated").textContent = fmt(DATA.updated); }
+  function render() { filters(); talk(); board(); document.getElementById("updated").textContent = fmt(DATA.updated); }
 
-  document.getElementById("board").addEventListener("click", e => {
+  document.getElementById("board").addEventListener("click", async e => {
+    const w = e.target.closest(".want");
+    if (w) {
+      const id = w.dataset.want; if (id in voted) return;
+      const f = DATA.features.find(x => x.id === id); if (!f) return;
+      voted[id] = wantN(f) + 1; save(); board();            /* show the vote at once */
+      if (!document.getElementById("rfp-data")) {           /* live page only: count it */
+        try { const r = await fetch(`${ABACUS}/hit/${VNS}/want-${encodeURIComponent(id)}`, { cache: "no-store" }); if (r.ok) { const v = (await r.json()).value; if (typeof v === "number") { voted[id] = Math.max(v, voted[id]); save(); board(); } } } catch (err) {}
+      }
+      return;
+    }
     const b = e.target.closest(".more"); if (!b) return;
     const id = b.dataset.more; open.has(id) ? open.delete(id) : open.add(id);
     board();

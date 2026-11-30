@@ -1,5 +1,5 @@
 {
- "schema": "0.3",
+ "schema": "0.4",
  "updated": "2026-11-30",
  "systems": [
   "Menus & home",
@@ -17,648 +17,813 @@
   "Transfers & scouting",
   "Match AI & simulation"
  ],
+ "links": {
+  "comments": "https://discord.gg/gtA2TsuSJd",
+  "suggest": "https://discord.gg/gtA2TsuSJd"
+ },
  "features": [
   {
+   "id": "board-transfers",
    "name": "Boards that steer AI transfers",
    "line": "Each AI club buys, sells, loans and renews the way its board wants.",
    "system": "Boards",
    "stage": "dev",
    "chip": "testing",
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "matchday-pages",
    "name": "MATCHDAY pages",
    "line": "Next match with both crests and form; fixtures as a season list and a month calendar; competitions with league tables, cup rounds and the 36-club Champions League league phase; top scorers per competition.",
    "system": "Menus & home",
    "stage": "dev",
    "chip": "testing",
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "squad-page",
    "name": "SQUAD page",
    "line": "Your squad on one page with status chips and starters; views on L2 / R2 (contract end and more), position filter on L1 / R1; tiles to Squad List, Game Plan, Player Status and Training.",
    "system": "Menus & home",
    "stage": "dev",
    "chip": "testing",
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "tactics-board",
    "name": "Tactics Board",
    "line": "Your saved game plans with their starting XI; flick the right stick to switch the plan your club uses.",
    "system": "Menus & home",
    "stage": "dev",
    "chip": "testing",
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "start-screens",
    "name": "RFP start and loading screens",
    "line": "A clean full-screen title screen and RFP wallpapers on the way to the menu.",
    "system": "Menus & home",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "top-menu",
    "name": "RFP top menu",
    "line": "A new main menu with the RFP wordmark and slanted highlights; myClub hidden, Multiplayer in its place.",
    "system": "Menus & home",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "ml-tabs",
    "name": "Six-tab Master League menu",
    "line": "HOME · MATCHDAY · SQUAD · RECRUITMENT · ACADEMY · CLUB, every screen where you'd look for it. The Youth Team becomes Under 21s; Square saves.",
    "system": "Menus & home",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "club-colours",
    "name": "Club-colour Master League home",
    "line": "The home menu takes your club's colours, for any club, with a slanted plate on the selected tab.",
    "system": "Menus & home",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "home-panels",
    "name": "More tabs and a restyled home",
    "line": "More room in the menu, and the home background and panels in the RFP look.",
    "system": "Menus & home",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "inbox",
    "name": "In-game inbox and newsroom",
    "line": "An FM-style inbox on the home screen: news from every RFP system, and decisions you answer. The lead story is always the most urgent one.",
    "system": "Menus & home",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "home-dashboard",
    "name": "Home dashboard",
    "line": "THIS WEEK card, Data Centre match brief and live tiles fed by the other RFP systems.",
    "system": "Menus & home",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "glyphs",
    "name": "Button art for your controller",
    "line": "Button prompts follow your controller setting, PlayStation or Xbox.",
    "system": "Menus & home",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "ability-words",
    "name": "Words, not numbers",
    "line": "All 25 abilities read as words on a nine-step scale (Poor → World Class); form, weak foot and injury resistance as words too. Playing styles and the hexagon stay.",
    "system": "Player ratings",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "no-ovr",
    "name": "No OVR",
    "line": "The overall rating is hidden on every Master League screen.",
    "system": "Player ratings",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "fuzzy-ratings",
    "name": "Scouted, fuzzy ratings",
    "line": "Your players are exact; other clubs' players are fuzzy, and better scouting makes them clearer.",
    "system": "Player ratings",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "regen-names",
    "name": "New names, real nationality mix",
    "line": "Retired players come back with a new, nationality-correct name, and clubs sign the mix of nationalities real clubs do. Your youth intake is local.",
    "system": "Regens",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "regen-profiles",
    "name": "Fresh regen profiles",
    "line": "New position, style, skills and body for every regen, a generic face instead of a retired star's, and skin tone by nationality.",
    "system": "Regens",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "regen-faces",
    "name": "A unique 3D face for every regen",
    "line": "Faces and hair generated for each new player from his nationality and family background.",
    "system": "Regens",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "name-pools",
    "name": "Name pools for every nationality",
    "line": "Realistic names for every PES nationality, including players who carry their family's naming tradition.",
    "system": "Regens",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "regen-talent",
    "name": "Talent that follows the real world",
    "line": "How good a new player can become depends on his country, his club and its academy, as in real football.",
    "system": "Regens",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "regen-looks",
    "name": "Eye colour by origin",
    "line": "Eye colour follows family origin and skin tone, from the game's own player data.",
    "system": "Regens",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "academy-levels",
    "name": "Academy levels modelled on real academies",
    "line": "Eight academy levels, from no academy to the world's best, each with real examples. Spending decides the level, and the level decides how far your scouts reach.",
    "system": "Academy",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "youth-growth",
    "name": "Youth growth that depends on you",
    "line": "Youngsters arrive with hidden potential and grow with coaching, facilities, minutes and form.",
    "system": "Academy",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "age-out",
    "name": "Academy players stay to 21",
    "line": "Academy players stay until 21, then leave as free agents.",
    "system": "Academy",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "ai-academies",
    "name": "AI academies",
    "line": "AI clubs develop their youngsters under the same rules as you.",
    "system": "Academy",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "new-players",
    "name": "Truly new players",
    "line": "Brand-new players created mid-career instead of reusing retired ones.",
    "system": "Academy",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "style-retune",
    "name": "Retuned playing styles",
    "line": "Styles tuned so each plays more like its real-world type.",
    "system": "Playing styles",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "style-new",
    "name": "New playing styles",
    "line": "Playing styles the base game doesn't have.",
    "system": "Playing styles",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "style-traits",
    "name": "Player traits and tendencies",
    "line": "Per-player traits, and players who lean toward behaviours by degree instead of an on/off style.",
    "system": "Playing styles",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "club-finances",
    "name": "Real club finances",
    "line": "Matchday, broadcast, commercial, trading and prize money, line by line. What you earn this season funds the next.",
    "system": "Club economy",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "budget-meeting",
    "name": "Board budget meeting",
    "line": "Each pre-season the board sets limits per department; you allocate inside them; what's left is your transfer and wage budget.",
    "system": "Club economy",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "reputation-money",
    "name": "Reputation, TV money and sponsors",
    "line": "Leagues and clubs ranked by results; broadcast, prize and sponsorship money follow the rank, split by real league models.",
    "system": "Club economy",
    "stage": "design",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "departments",
    "name": "Club departments and facilities",
    "line": "Academy, scouting, medical, training, stadium and more: fund them, build them up over real build times, or watch them decline.",
    "system": "Club economy",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "money-rules",
    "name": "Debt, financial rules and AI budgets",
    "line": "Debt has consequences, UEFA-style rules bite, and AI clubs only buy what they can afford.",
    "system": "Club economy",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "board-types",
    "name": "Boards with character",
    "line": "Every club has an ownership model and a board type, from patient custodians to revolving-door owners.",
    "system": "Boards",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "board-change",
    "name": "Boards change",
    "line": "Elections, takeovers and trustee periods change a club's board mid-career.",
    "system": "Boards",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "sackings",
    "name": "Sackings and hirings",
    "line": "AI boards sack and hire coaches on their own expectations, at any point of the season.",
    "system": "Boards",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "your-board",
    "name": "Your job on the line",
    "line": "Your board sets objectives and judges you on the same model; a new board recruits differently.",
    "system": "Boards",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "injury-model",
    "name": "Injuries for every club, from real data",
    "line": "AI clubs get injured too. Match and training injuries with types and lengths from elite-football data; your medical staff change the odds.",
    "system": "Injuries",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "rehab",
    "name": "Rehab and surgery",
    "line": "Serious injuries need surgery, and players come back through rehab.",
    "system": "Injuries",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "referees",
    "name": "Referees, cards and suspensions",
    "line": "Fouls, cards and bans that behave like real football, simulated matches included.",
    "system": "Referees",
    "stage": "dev",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "lower-divisions",
    "name": "New lower divisions",
    "line": "Real lower divisions added under existing leagues, with promotion and relegation.",
    "system": "Lower divisions",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "running-data",
    "name": "Running data",
    "line": "Distance, sprints and heatmaps, per 90 minutes.",
    "system": "Match stats",
    "stage": "dev",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "xg",
    "name": "Real-world xG",
    "line": "Expected goals and post-shot xG from a model trained on real shots.",
    "system": "Match stats",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "match-report",
    "name": "Match report",
    "line": "Pass maps, defensive maps and the full match report, first on a second screen, later in the game.",
    "system": "Match stats",
    "stage": "design",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "save-data",
    "name": "Mod data that follows your save",
    "line": "RFP's career data saves and reloads with the game, and each career keeps its own.",
    "system": "Foundation",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "news",
    "name": "News stories from your season",
    "line": "Match reports, form runs, derbies, injuries and board reactions written for your career, in three voices.",
    "system": "Menus & home",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "hub",
    "name": "One in-game hub for every RFP mod",
    "line": "A single RFP panel in the game with clear pages, settings and key hints for every mod.",
    "system": "Menus & home",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "ml-restyle",
    "name": "Every Master League screen in the RFP look",
    "line": "Squad, transfer, club and settings screens restyled to match the RFP home.",
    "system": "Menus & home",
    "stage": "design",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "player-values",
    "name": "Realistic player values and wages",
    "line": "Market values, asking fees and wage demands from our own model, calibrated on real players.",
    "system": "Club economy",
    "stage": "design",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "coach-profiles",
    "name": "Coach profiles",
    "line": "A new coach brings his own formation and game plan, and the team plays differently.",
    "system": "Boards",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "hair-origin",
    "name": "Hair and beards by origin",
    "line": "Hairstyles, hair colour and beards follow the player's origin, from straight cuts to curls, afros, braids and dreads.",
    "system": "Regens",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "league-choice",
    "name": "Choose your leagues",
    "line": "At a new career's first day, pick which leagues get full regen faces, FM-style.",
    "system": "Menus & home",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "menu-font",
    "name": "RFP menu font",
    "line": "A new open-licence font across the game's menus, in HD and 4K.",
    "system": "Menus & home",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "load-save",
    "name": "Load and save screens",
    "line": "Career load and save screens in the RFP look, with your club's crest on every save.",
    "system": "Menus & home",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "menu-music",
    "name": "Menu music player",
    "line": "Your own music in the menus: shuffle, Select for the next track, track name on screen, fades out for matches. Ships with an empty music folder.",
    "system": "Menus & home",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "any-language",
    "name": "Works in every game language",
    "line": "RFP's menu labels show in whatever language the game runs in.",
    "system": "Menus & home",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "ml-setup",
    "name": "New career set-up in RFP style",
    "line": "The Master League set-up screens restyled: line-up, club, manager, settings and database.",
    "system": "Menus & home",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "version-check",
    "name": "Right-game check",
    "line": "RFP checks your game version at start and stays off, with a message, if it is not the build RFP was made for.",
    "system": "Foundation",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "any-pc",
    "name": "Works on any PC",
    "line": "Finds your Master League saves wherever Windows keeps them.",
    "system": "Foundation",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "match-length",
    "name": "Optional 20-minute matches",
    "line": "Master League matches can be set to 20 minutes; off by default.",
    "system": "Foundation",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "bug-report",
    "name": "One-click bug report",
    "line": "Run one file after a crash or bug and attach the zip it makes; no personal data in it.",
    "system": "Foundation",
    "stage": "released",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "transfer-stance",
    "name": "Clubs that answer like real clubs",
    "line": "Every club takes a stance on each approach: not for sale, open to offers or keen to sell, then negotiates from it, for your deals and AI to AI.",
    "system": "Transfers & scouting",
    "stage": "design",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "recruitment-screens",
    "name": "Recruitment, scouting and talks screens",
    "line": "Transfers, scouting, shortlist and market pages in the RFP look: send scouts out, read their reports and digest, and run talks for players in and out.",
    "system": "Transfers & scouting",
    "stage": "design",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "player-profile",
    "name": "Player Profile",
    "line": "One profile screen for any player: header, career history, values and what your scouts know.",
    "system": "Menus & home",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "finance-screens",
    "name": "Native CLUB screens",
    "line": "Finances, budget meeting, facilities and reputation as real game screens.",
    "system": "Club economy",
    "stage": "design",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "smarter-calendar",
    "name": "Smarter calendar",
    "line": "Master League advances until something needs you: your matches, decisions waiting for an answer and big events, and at least every 3 days.",
    "system": "Foundation",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "user-sacking",
    "name": "You can be sacked any day",
    "line": "Your board can sack you on any date; the vanilla dismissal scenes are gone and job offers arrive within days.",
    "system": "Boards",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "coach-moves",
    "name": "Coaches move between clubs",
    "line": "Coaches are hired and sacked across the league, not only at your club.",
    "system": "Boards",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "negotiations",
    "name": "Negotiations that take time",
    "line": "Replies come at the pace of the other club's board and urgency; counter-offers, walk-aways, rival bids and deadline-day pressure.",
    "system": "Transfers & scouting",
    "stage": "design",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "talent-score",
    "name": "Talent score",
    "line": "One score per player in words, judged on what he does in his position, in place of OVR.",
    "system": "Player ratings",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "first-team-promotion",
    "name": "Promotion to the first team",
    "line": "Academy players earn a professional contract and a first-team place.",
    "system": "Academy",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "senior-training",
    "name": "Training drives senior growth",
    "line": "First-team players improve and decline through training, matches and age, for every club.",
    "system": "Academy",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "archetypes",
    "name": "Player archetypes and subtypes",
    "line": "34 archetypes and 94 subtypes, each with its own behaviour on and off the ball, for every player.",
    "system": "Playing styles",
    "stage": "dev",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "on-ball-decisions",
    "name": "Smarter on-ball decisions",
    "line": "Players choose passes and runs more like real footballers.",
    "system": "Match AI & simulation",
    "stage": "dev",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "opponent-tactics",
    "name": "Opponents with a tactical identity",
    "line": "AI managers set up and change their tactics like real coaches.",
    "system": "Match AI & simulation",
    "stage": "future",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "sim-results",
    "name": "Realistic simulated results",
    "line": "RFP's own result model for simulated matches, yours and AI fixtures, measured against real leagues.",
    "system": "Match AI & simulation",
    "stage": "dev",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "animations",
    "name": "New animations",
    "line": "Gameplay motions replaced and added from broadcast footage.",
    "system": "Match AI & simulation",
    "stage": "design",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "match-ratings",
    "name": "Better match ratings",
    "line": "Match ratings reworked, and AI players rated every match too.",
    "system": "Match stats",
    "stage": "dev",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "no-cutscenes",
    "name": "No Master League cutscenes",
    "line": "Board, press, signing and sacking cutscenes skipped, with their effect on your career kept.",
    "system": "Menus & home",
    "stage": "design",
    "chip": null,
-   "leads": []
+   "leads": [],
+   "votes": 0
   },
   {
+   "id": "r-youth-growth",
    "name": "How the game grows young players",
    "line": "When youngsters improve in the base game, by how much, and where that can be replaced.",
    "system": "Academy",
@@ -666,9 +831,11 @@
    "chip": null,
    "leads": [
     "Youth growth that depends on you"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-youth-intake",
    "name": "Youth intake in a live career",
    "line": "When new youngsters arrive and how growth behaves across a save and reload.",
    "system": "Academy",
@@ -677,9 +844,11 @@
    "leads": [
     "Youth growth that depends on you",
     "Academy players stay to 21"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-academy-levels",
    "name": "Real-world academy levels",
    "line": "Certification, spending and output of real academies worldwide, turned into eight levels.",
    "system": "Academy",
@@ -687,9 +856,11 @@
    "chip": null,
    "leads": [
     "Academy levels modelled on real academies"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-talent-pools",
    "name": "Where the world's talent comes from",
    "line": "How many top players each country produces, from real ratings and where players play.",
    "system": "Regens",
@@ -697,9 +868,11 @@
    "chip": null,
    "leads": [
     "Talent that follows the real world"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-descent",
    "name": "Family backgrounds of home-grown players",
    "line": "For every country, the share of home-grown players with foreign roots and where those roots lie.",
    "system": "Regens",
@@ -708,9 +881,11 @@
    "leads": [
     "Name pools for every nationality",
     "A unique 3D face for every regen"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-faces",
    "name": "How the game builds a face",
    "line": "How a player's face is shaped and stored, so new faces can be generated for regens.",
    "system": "Regens",
@@ -718,9 +893,11 @@
    "chip": null,
    "leads": [
     "A unique 3D face for every regen"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-hair",
    "name": "Hair and beards by ancestry",
    "line": "Common hair and beard styles per ancestry group, from 2,838 labelled real faces.",
    "system": "Regens",
@@ -728,9 +905,11 @@
    "chip": null,
    "leads": [
     "A unique 3D face for every regen"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-abilities",
    "name": "What the abilities do",
    "line": "Where every ability lives and how abilities feed into a match. First pass done.",
    "system": "Player ratings",
@@ -739,9 +918,11 @@
    "leads": [
     "Scouted, fuzzy ratings",
     "Player traits and tendencies"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-styles",
    "name": "How playing styles work",
    "line": "Where playing styles are stored, which positions they apply to and when the game checks them.",
    "system": "Playing styles",
@@ -750,9 +931,11 @@
    "leads": [
     "Retuned playing styles",
     "New playing styles"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-movement",
    "name": "Measuring movement in a match",
    "line": "Player positions, distances and sprints read live during a match.",
    "system": "Match stats",
@@ -761,9 +944,11 @@
    "leads": [
     "Running data",
     "Match report"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-ai-passing",
    "name": "How AI players choose a pass",
    "line": "How computer-controlled players weigh a pass, a dribble or a shot, and pick the receiver.",
    "system": "Playing styles",
@@ -771,9 +956,11 @@
    "chip": null,
    "leads": [
     "Player traits and tendencies"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-ai-squads",
    "name": "How AI clubs build squads",
    "line": "How AI clubs pick signings, sales, loans and renewals, and which of those a board can steer.",
    "system": "Boards",
@@ -781,9 +968,11 @@
    "chip": null,
    "leads": [
     "Boards that steer AI transfers"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-real-boards",
    "name": "Real boards of the Süper Lig",
    "line": "The real ownership and board behaviour of the 18 clubs over the last three seasons.",
    "system": "Boards",
@@ -791,9 +980,11 @@
    "chip": null,
    "leads": [
     "Boards with character"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-budgets",
    "name": "Where club money lives",
    "line": "Where the game keeps transfer and wage budgets, and how they change through a season.",
    "system": "Club economy",
@@ -802,9 +993,11 @@
    "leads": [
     "Real club finances",
     "Board budget meeting"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-injuries-game",
    "name": "How the game decides injuries",
    "line": "When the base game rolls injuries in training and matches, and which clubs it covers.",
    "system": "Injuries",
@@ -812,9 +1005,11 @@
    "chip": null,
    "leads": [
     "Injuries for every club, from real data"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-injuries-real",
    "name": "Real injury data",
    "line": "Injury and illness rates, types and lengths from elite-football studies.",
    "system": "Injuries",
@@ -823,9 +1018,11 @@
    "leads": [
     "Injuries for every club, from real data",
     "Rehab and surgery"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-cards",
    "name": "Cards and suspensions",
    "line": "The card and suspension rules for every competition, simulated matches included.",
    "system": "Referees",
@@ -833,9 +1030,11 @@
    "chip": null,
    "leads": [
     "Referees, cards and suspensions"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-fouls",
    "name": "How a referee calls a foul",
    "line": "Every tackle and its verdict logged over full matches, to learn what makes a foul or a card.",
    "system": "Referees",
@@ -843,9 +1042,11 @@
    "chip": null,
    "leads": [
     "Referees, cards and suspensions"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-career-save",
    "name": "How a career saves and loads",
    "line": "Which career is loaded, when days and matches pass, and when the game saves.",
    "system": "Foundation",
@@ -853,9 +1054,11 @@
    "chip": null,
    "leads": [
     "Mod data that follows your save"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-tv-models",
    "name": "Real TV-money models",
    "line": "How real leagues split broadcast money: equal shares, merit, audience and history.",
    "system": "Club economy",
@@ -863,9 +1066,11 @@
    "chip": null,
    "leads": [
     "Reputation, TV money and sponsors"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-player-values",
    "name": "Real player values and contracts",
    "line": "Current market values, positions and contracts of real players, as the anchor for our value model.",
    "system": "Club economy",
@@ -873,9 +1078,11 @@
    "chip": null,
    "leads": [
     "Realistic player values and wages"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-talent-dynamics",
    "name": "Talent that rises and falls",
    "line": "Each country's talent level from real data, with golden generations and slumps tested over 30 simulated seasons.",
    "system": "Regens",
@@ -883,9 +1090,11 @@
    "chip": null,
    "leads": [
     "Talent that follows the real world"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-coaches",
    "name": "How the game handles coaches",
    "line": "When the base game sacks a manager, how AI clubs swap coaches, and how a club's tactics can follow its coach.",
    "system": "Boards",
@@ -894,9 +1103,11 @@
    "leads": [
     "Sackings and hirings",
     "Coach profiles"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-scouting-game",
    "name": "How the base game scouts players",
    "line": "What scouts find, how fast, and which parts of it RFP can take over.",
    "system": "Transfers & scouting",
@@ -904,9 +1115,11 @@
    "chip": null,
    "leads": [
     "Recruitment, scouting and talks screens"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-scouting-real",
    "name": "How real clubs scout",
    "line": "Scouting departments, assignments and reports at real clubs, as the model for RFP's scouting.",
    "system": "Transfers & scouting",
@@ -914,9 +1127,11 @@
    "chip": null,
    "leads": [
     "Recruitment, scouting and talks screens"
-   ]
+   ],
+   "votes": 0
   },
   {
+   "id": "r-style-decisions",
    "name": "What each playing style makes a player do",
    "line": "Every playing-style decision the AI makes, described, and the values behind them, as the base for retuned and new styles.",
    "system": "Playing styles",
@@ -925,7 +1140,8 @@
    "leads": [
     "Retuned playing styles",
     "New playing styles"
-   ]
+   ],
+   "votes": 0
   }
  ]
 }
