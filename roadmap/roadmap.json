@@ -494,7 +494,7 @@
    "line": "Every RFP Lab 1 feature running on SP Football Life 2027, with Football Life's own screens restyled to match RFP.",
    "system": "Foundation",
    "stage": "dev",
-   "chip": null,
+   "chip": "testing",
    "leads": []
   },
   {
