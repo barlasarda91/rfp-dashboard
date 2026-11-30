@@ -1,6 +1,6 @@
 {
  "schema": "0.3",
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -13,7 +13,8 @@
   "Referees",
   "Lower divisions",
   "Match stats",
-  "Foundation"
+  "Foundation",
+  "Transfers & scouting"
  ],
  "features": [
   {
@@ -489,6 +490,30 @@
    "leads": []
   },
   {
+   "name": "RFP on Football Life 27",
+   "line": "Every RFP Lab 1 feature running on SP Football Life 2027, with Football Life's own screens restyled to match RFP.",
+   "system": "Foundation",
+   "stage": "dev",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Clubs that answer like real clubs",
+   "line": "Every club takes a stance on each approach: not for sale, open to offers or keen to sell, then negotiates from it, for your deals and AI to AI.",
+   "system": "Transfers & scouting",
+   "stage": "design",
+   "chip": null,
+   "leads": []
+  },
+  {
+   "name": "Recruitment, scouting and talks screens",
+   "line": "Transfers, scouting, shortlist and market pages in the RFP look: send scouts out, read their reports and digest, and run talks for players in and out.",
+   "system": "Transfers & scouting",
+   "stage": "design",
+   "chip": null,
+   "leads": []
+  },
+  {
    "name": "How the game grows young players",
    "line": "When youngsters improve in the base game, by how much, and where that can be replaced.",
    "system": "Academy",
@@ -724,6 +749,37 @@
    "leads": [
     "Sackings and hirings",
     "Coach profiles"
+   ]
+  },
+  {
+   "name": "How the base game scouts players",
+   "line": "What scouts find, how fast, and which parts of it RFP can take over.",
+   "system": "Transfers & scouting",
+   "stage": "researched",
+   "chip": null,
+   "leads": [
+    "Recruitment, scouting and talks screens"
+   ]
+  },
+  {
+   "name": "How real clubs scout",
+   "line": "Scouting departments, assignments and reports at real clubs, as the model for RFP's scouting.",
+   "system": "Transfers & scouting",
+   "stage": "researched",
+   "chip": null,
+   "leads": [
+    "Recruitment, scouting and talks screens"
+   ]
+  },
+  {
+   "name": "What each playing style makes a player do",
+   "line": "Every playing-style decision the AI makes, described, and the values behind them, as the base for retuned and new styles.",
+   "system": "Playing styles",
+   "stage": "researched",
+   "chip": null,
+   "leads": [
+    "Retuned playing styles",
+    "New playing styles"
    ]
   }
  ]
