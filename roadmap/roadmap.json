@@ -1,6 +1,6 @@
 {
  "schema": "0.4",
- "updated": "2026-12-01",
+ "updated": "2026-12-05",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -667,7 +667,7 @@
    "name": "Player Profile",
    "line": "One profile screen for any player: header, career history, values and what your scouts know.",
    "system": "Menus & home",
-   "stage": "future",
+   "stage": "ready",
    "chip": null,
    "leads": [],
    "votes": 0
@@ -993,6 +993,18 @@
    "leads": [
     "Real club finances",
     "Board budget meeting"
+   ],
+   "votes": 0
+  },
+  {
+   "id": "r-income",
+   "name": "Replacing the game's own income",
+   "line": "Turning off the base game's income and checking what happens to a club's value and at season end.",
+   "system": "Club economy",
+   "stage": "researched",
+   "chip": null,
+   "leads": [
+    "Real club finances"
    ],
    "votes": 0
   },
