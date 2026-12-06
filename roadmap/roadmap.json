@@ -1,6 +1,6 @@
 {
  "schema": "0.4",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -30,7 +30,7 @@
    "stage": "dev",
    "chip": "testing",
    "leads": [],
-   "votes": 0
+   "votes": 1
   },
   {
    "id": "matchday-pages",
