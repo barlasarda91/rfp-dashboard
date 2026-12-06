@@ -33,6 +33,16 @@
    "votes": 1
   },
   {
+   "id": "match-report",
+   "name": "Match report",
+   "line": "Pass maps, defensive maps and the full match report, first on a second screen, later in the game.",
+   "system": "Match stats",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 0
+  },
+  {
    "id": "matchday-pages",
    "name": "MATCHDAY pages",
    "line": "Next match with both crests and form; fixtures as a season list and a month calendar; competitions with league tables, cup rounds and the 36-club Champions League league phase; top scorers per competition.",
@@ -458,16 +468,6 @@
    "line": "Expected goals and post-shot xG from a model trained on real shots.",
    "system": "Match stats",
    "stage": "future",
-   "chip": null,
-   "leads": [],
-   "votes": 0
-  },
-  {
-   "id": "match-report",
-   "name": "Match report",
-   "line": "Pass maps, defensive maps and the full match report, first on a second screen, later in the game.",
-   "system": "Match stats",
-   "stage": "design",
    "chip": null,
    "leads": [],
    "votes": 0
