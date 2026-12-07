@@ -1,6 +1,6 @@
 {
  "schema": "0.4",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -33,9 +33,9 @@
    "votes": 1
   },
   {
-   "id": "match-report",
-   "name": "Match report",
-   "line": "Pass maps, defensive maps and the full match report, first on a second screen, later in the game.",
+   "id": "xg",
+   "name": "Real-world xG",
+   "line": "Expected goals and post-shot xG from a model trained on real shots.",
    "system": "Match stats",
    "stage": "dev",
    "chip": "testing",
@@ -463,11 +463,11 @@
    "votes": 1
   },
   {
-   "id": "xg",
-   "name": "Real-world xG",
-   "line": "Expected goals and post-shot xG from a model trained on real shots.",
+   "id": "match-report",
+   "name": "Match report",
+   "line": "Pass maps, defensive maps and the full match report, first on a second screen, later in the game.",
    "system": "Match stats",
-   "stage": "future",
+   "stage": "design",
    "chip": null,
    "leads": [],
    "votes": 0
