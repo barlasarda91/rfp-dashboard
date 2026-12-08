@@ -73,6 +73,16 @@
    "votes": 1
   },
   {
+   "id": "player-profile",
+   "name": "Player Profile",
+   "line": "One profile screen for any player: header, career history, values and what your scouts know.",
+   "system": "Menus & home",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 0
+  },
+  {
    "id": "start-screens",
    "name": "RFP start and loading screens",
    "line": "A clean full-screen title screen and RFP wallpapers on the way to the menu.",
@@ -663,16 +673,6 @@
    "votes": 0
   },
   {
-   "id": "player-profile",
-   "name": "Player Profile",
-   "line": "One profile screen for any player: header, career history, values and what your scouts know.",
-   "system": "Menus & home",
-   "stage": "ready",
-   "chip": null,
-   "leads": [],
-   "votes": 0
-  },
-  {
    "id": "finance-screens",
    "name": "Native CLUB screens",
    "line": "Finances, budget meeting, facilities and reputation as real game screens.",
@@ -1152,6 +1152,18 @@
    "leads": [
     "Retuned playing styles",
     "New playing styles"
+   ],
+   "votes": 0
+  },
+  {
+   "id": "r-kicks",
+   "name": "How a kick becomes a ball flight",
+   "line": "How the game turns a shot or pass into direction, power, height and spin, and where the quality of contact with the ball could come in.",
+   "system": "Match AI & simulation",
+   "stage": "research",
+   "chip": null,
+   "leads": [
+    "Smarter on-ball decisions"
    ],
    "votes": 0
   }
