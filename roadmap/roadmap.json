@@ -1,6 +1,6 @@
 {
  "schema": "0.4",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -31,16 +31,6 @@
    "chip": "testing",
    "leads": [],
    "votes": 1
-  },
-  {
-   "id": "xg",
-   "name": "Real-world xG",
-   "line": "Expected goals and post-shot xG from a model trained on real shots.",
-   "system": "Match stats",
-   "stage": "dev",
-   "chip": "testing",
-   "leads": [],
-   "votes": 0
   },
   {
    "id": "matchday-pages",
@@ -471,6 +461,16 @@
    "chip": null,
    "leads": [],
    "votes": 1
+  },
+  {
+   "id": "xg",
+   "name": "Real-world xG",
+   "line": "Expected goals and post-shot xG from a model trained on real shots.",
+   "system": "Match stats",
+   "stage": "design",
+   "chip": null,
+   "leads": [],
+   "votes": 0
   },
   {
    "id": "match-report",
