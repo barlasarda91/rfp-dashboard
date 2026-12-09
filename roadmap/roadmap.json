@@ -1,6 +1,6 @@
 {
  "schema": "0.4",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -230,7 +230,7 @@
    "stage": "future",
    "chip": null,
    "leads": [],
-   "votes": 0
+   "votes": 1
   },
   {
    "id": "regen-looks",
