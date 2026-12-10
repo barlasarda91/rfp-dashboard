@@ -1,6 +1,6 @@
 {
  "schema": "0.4",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -31,6 +31,16 @@
    "chip": "testing",
    "leads": [],
    "votes": 1
+  },
+  {
+   "id": "xg",
+   "name": "Real-world xG",
+   "line": "Expected goals and post-shot xG from a model trained on real shots.",
+   "system": "Match stats",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 0
   },
   {
    "id": "matchday-pages",
@@ -461,16 +471,6 @@
    "chip": null,
    "leads": [],
    "votes": 1
-  },
-  {
-   "id": "xg",
-   "name": "Real-world xG",
-   "line": "Expected goals and post-shot xG from a model trained on real shots.",
-   "system": "Match stats",
-   "stage": "design",
-   "chip": null,
-   "leads": [],
-   "votes": 0
   },
   {
    "id": "match-report",
@@ -1066,6 +1066,19 @@
    "chip": null,
    "leads": [
     "Mod data that follows your save"
+   ],
+   "votes": 0
+  },
+  {
+   "id": "r-mail",
+   "name": "How the game keeps mail and news",
+   "line": "Where the base game stores its messages and news, so RFP news can sit beside them.",
+   "system": "Menus & home",
+   "stage": "research",
+   "chip": null,
+   "leads": [
+    "In-game inbox and newsroom",
+    "News stories from your season"
    ],
    "votes": 0
   },
