@@ -1,6 +1,6 @@
 {
  "schema": "0.4",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -22,6 +22,16 @@
   "suggest": "https://discord.gg/gtA2TsuSJd"
  },
  "features": [
+  {
+   "id": "inbox",
+   "name": "In-game inbox and newsroom",
+   "line": "An FM-style inbox on the home screen: news from every RFP system, and decisions you answer. The lead story is always the most urgent one.",
+   "system": "Menus & home",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 0
+  },
   {
    "id": "board-transfers",
    "name": "Boards that steer AI transfers",
@@ -128,16 +138,6 @@
    "line": "More room in the menu, and the home background and panels in the RFP look.",
    "system": "Menus & home",
    "stage": "released",
-   "chip": null,
-   "leads": [],
-   "votes": 0
-  },
-  {
-   "id": "inbox",
-   "name": "In-game inbox and newsroom",
-   "line": "An FM-style inbox on the home screen: news from every RFP system, and decisions you answer. The lead story is always the most urgent one.",
-   "system": "Menus & home",
-   "stage": "future",
    "chip": null,
    "leads": [],
    "votes": 0
@@ -517,7 +517,7 @@
    "name": "Every Master League screen in the RFP look",
    "line": "Squad, transfer, club and settings screens restyled to match the RFP home.",
    "system": "Menus & home",
-   "stage": "design",
+   "stage": "next",
    "chip": null,
    "leads": [],
    "votes": 1
@@ -677,7 +677,7 @@
    "name": "Native CLUB screens",
    "line": "Finances, budget meeting, facilities and reputation as real game screens.",
    "system": "Club economy",
-   "stage": "design",
+   "stage": "ready",
    "chip": null,
    "leads": [],
    "votes": 0
