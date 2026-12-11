@@ -53,6 +53,16 @@
    "votes": 0
   },
   {
+   "id": "news",
+   "name": "News stories from your season",
+   "line": "Match reports, form runs, derbies, injuries and board reactions written for your career, in three voices.",
+   "system": "Menus & home",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 0
+  },
+  {
    "id": "matchday-pages",
    "name": "MATCHDAY pages",
    "line": "Next match with both crests and form; fixtures as a season list and a month calendar; competitions with league tables, cup rounds and the 36-club Champions League league phase; top scorers per competition.",
@@ -91,6 +101,16 @@
    "chip": "testing",
    "leads": [],
    "votes": 0
+  },
+  {
+   "id": "smarter-calendar",
+   "name": "Smarter calendar",
+   "line": "Master League advances until something needs you: your matches, decisions waiting for an answer and big events, and at least every 3 days.",
+   "system": "Foundation",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 1
   },
   {
    "id": "start-screens",
@@ -337,7 +357,7 @@
    "name": "Real club finances",
    "line": "Matchday, broadcast, commercial, trading and prize money, line by line. What you earn this season funds the next.",
    "system": "Club economy",
-   "stage": "future",
+   "stage": "design",
    "chip": null,
    "leads": [],
    "votes": 0
@@ -347,7 +367,7 @@
    "name": "Board budget meeting",
    "line": "Each pre-season the board sets limits per department; you allocate inside them; what's left is your transfer and wage budget.",
    "system": "Club economy",
-   "stage": "future",
+   "stage": "next",
    "chip": null,
    "leads": [],
    "votes": 0
@@ -488,16 +508,6 @@
    "line": "RFP's career data saves and reloads with the game, and each career keeps its own.",
    "system": "Foundation",
    "stage": "released",
-   "chip": null,
-   "leads": [],
-   "votes": 0
-  },
-  {
-   "id": "news",
-   "name": "News stories from your season",
-   "line": "Match reports, form runs, derbies, injuries and board reactions written for your career, in three voices.",
-   "system": "Menus & home",
-   "stage": "future",
    "chip": null,
    "leads": [],
    "votes": 0
@@ -681,16 +691,6 @@
    "chip": null,
    "leads": [],
    "votes": 0
-  },
-  {
-   "id": "smarter-calendar",
-   "name": "Smarter calendar",
-   "line": "Master League advances until something needs you: your matches, decisions waiting for an answer and big events, and at least every 3 days.",
-   "system": "Foundation",
-   "stage": "future",
-   "chip": null,
-   "leads": [],
-   "votes": 1
   },
   {
    "id": "user-sacking",
