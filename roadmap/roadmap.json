@@ -1,6 +1,6 @@
 {
  "schema": "0.4",
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -101,16 +101,6 @@
    "chip": "testing",
    "leads": [],
    "votes": 0
-  },
-  {
-   "id": "smarter-calendar",
-   "name": "Smarter calendar",
-   "line": "Master League advances until something needs you: your matches, decisions waiting for an answer and big events, and at least every 3 days.",
-   "system": "Foundation",
-   "stage": "dev",
-   "chip": "testing",
-   "leads": [],
-   "votes": 1
   },
   {
    "id": "start-screens",
@@ -691,6 +681,16 @@
    "chip": null,
    "leads": [],
    "votes": 0
+  },
+  {
+   "id": "smarter-calendar",
+   "name": "Smarter calendar",
+   "line": "Master League advances until something needs you: your matches, decisions waiting for an answer and big events, and at least every 3 days.",
+   "system": "Foundation",
+   "stage": "design",
+   "chip": null,
+   "leads": [],
+   "votes": 1
   },
   {
    "id": "user-sacking",
