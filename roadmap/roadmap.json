@@ -23,6 +23,16 @@
  },
  "features": [
   {
+   "id": "board-transfers",
+   "name": "Boards that steer AI transfers",
+   "line": "Each AI club buys, sells, loans and renews the way its board wants.",
+   "system": "Boards",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 1
+  },
+  {
    "id": "xg",
    "name": "Real-world xG",
    "line": "Expected goals and post-shot xG from a model trained on real shots.",
@@ -391,16 +401,6 @@
    "chip": null,
    "leads": [],
    "votes": 0
-  },
-  {
-   "id": "board-transfers",
-   "name": "Boards that steer AI transfers",
-   "line": "Each AI club buys, sells, loans and renews the way its board wants.",
-   "system": "Boards",
-   "stage": "design",
-   "chip": null,
-   "leads": [],
-   "votes": 1
   },
   {
    "id": "board-change",
