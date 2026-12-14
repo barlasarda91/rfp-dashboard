@@ -281,6 +281,49 @@ td.rel { font-size: 12px; color: var(--muted); text-align: center }
 .w.parked .lgd b { margin: 0 4px 0 8px }
 .tbl td:first-child { max-width: 0 } /* long step names ellipsize instead of widening the table */
 tr.pk .kind { opacity: .55 }
+
+/* v0.11 Messages tab */
+.mtbl .mft { display: none; font-size: 11px; margin-top: 2px }
+.msgs { padding-block: 18px 34px; display: grid; gap: 12px }
+.mbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px }
+.mbar .l { font: 500 11px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); display: inline-flex; align-items: center; gap: 8px }
+.mbar select { font: 400 13px var(--mono); padding: 6px 8px; background: var(--room); color: var(--chalk); border: 0; box-shadow: inset 0 0 0 1px var(--line); border-radius: 0 }
+.mtbl tr.msg { cursor: pointer }
+.mtbl tr.msg:hover td { background: var(--tile-2) }
+.mtbl tr.msg:focus-visible { outline: 2px solid var(--chalk); outline-offset: -2px }
+.mtbl .mid { display: block; font-size: 11px; margin-top: 2px }
+.mtbl td.ft { white-space: nowrap }
+.mtbl td.ft .tag { margin-right: 4px }
+.mtbl .arr { color: var(--muted); margin: 0 6px 0 2px }
+.ms-open { background: var(--chalk); color: var(--plate-ink) }
+.ms-taken { background: var(--work); color: var(--plate-ink) }
+.ms-done { background: var(--ok); color: var(--plate-ink) }
+.ms-withdrawn { background: transparent; color: var(--faint); box-shadow: inset 0 0 0 1px var(--line) }
+tr.mdet td { background: color-mix(in srgb, var(--ground) 55%, var(--tile)); padding: 0 }
+.mdetail { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 0 }
+.mdetail > div { padding: 14px 16px; min-width: 0 }
+.mdetail .k { font: 500 10.5px/1.2 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: color-mix(in srgb, var(--chalk) 50%, transparent); display: block; margin-bottom: 6px }
+.mbody { font-size: 14px; line-height: 1.55; color: color-mix(in srgb, var(--chalk) 85%, transparent); overflow-wrap: anywhere; max-height: 420px; overflow: auto }
+.mbody code { font: 400 12.5px var(--mono); background: var(--tile-3); padding: 0 4px }
+.mside { border-left: 1px solid var(--line); display: grid; gap: 14px; align-content: start }
+.mside p { font-size: 13px; line-height: 1.45; margin-top: 4px; overflow-wrap: anywhere }
+.ans { display: grid; grid-template-columns: auto auto 1fr; gap: 4px 8px; align-items: center; padding: 6px 0; border-top: 1px solid var(--line) }
+.ans:first-of-type { border-top: 0 }
+.ans p { grid-column: 1 / -1; margin: 0; color: color-mix(in srgb, var(--chalk) 80%, transparent) }
+.as { font: 700 11px/1 var(--display); letter-spacing: .1em; text-transform: uppercase; padding: 3px 6px; color: var(--plate-ink); justify-self: start }
+.as-seen { background: var(--tile-3); color: var(--chalk) } .as-taken { background: var(--work) } .as-done { background: var(--ok) } .as-declined { background: var(--alert) } .as-none { background: transparent; color: var(--faint); box-shadow: inset 0 0 0 1px var(--line) }
+.slink { font: 400 12.5px/1.4 var(--mono); color: var(--chalk); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 3px }
+.slink:hover { text-decoration-color: var(--chalk) }
+.w h3 .slink { margin-left: auto; font-size: 11px; text-transform: none; letter-spacing: 0 }
+.mside .chats { display: flex; flex-wrap: wrap; gap: 6px 12px }
+.mbad { margin-top: 6px }
+@media (max-width: 980px) { .mdetail { grid-template-columns: minmax(0, 1fr) } .mside { border-left: 0; border-top: 1px solid var(--line) } .mtbl td.ft { white-space: normal } }
+.mtbl { table-layout: fixed; width: 100%; min-width: 760px }
+.mtbl th:nth-child(1) { width: 40% } .mtbl th:nth-child(2) { width: 22% } .mtbl th:nth-child(3) { width: 104px } .mtbl th:nth-child(4) { width: 13% } .mtbl th:nth-child(5) { width: 70px }
+.mtbl td.stc { width: auto }
+.mtbl td.ft { white-space: normal; line-height: 1.9 }
+@media (max-width: 700px) { .mtbl { min-width: 0; table-layout: auto } .mtbl th:nth-child(2), .mtbl tr.msg td:nth-child(2), .mtbl th:nth-child(n+4), .mtbl tr.msg td:nth-child(n+4) { display: none } .mtbl th:nth-child(1) { width: auto } .mtbl th:nth-child(3) { width: 84px } .mbody { max-height: none } .mtbl .mft { display: block } }
+.w.parked .lgd span { white-space: nowrap }
 </style>
 </head>
 <body>
@@ -290,6 +333,7 @@ tr.pk .kind { opacity: .55 }
     <nav class="views" id="views" role="tablist" aria-label="Views">
       <button class="vtab" role="tab" data-v="dashboard" aria-selected="true"><span>Dashboard</span></button>
       <button class="vtab" role="tab" data-v="tests" aria-selected="false"><span>Tests<span class="tn" id="testsn"></span></span></button>
+      <button class="vtab" role="tab" data-v="messages" aria-selected="false"><span>Messages<span class="tn" id="msgn"></span></span></button>
       <button class="vtab" role="tab" data-v="table" aria-selected="false"><span>Table</span></button>
       <button class="vtab" role="tab" data-v="kanban" aria-selected="false"><span>Kanban</span></button>
       <button class="vtab" role="tab" data-v="timeline" aria-selected="false"><span>Timeline</span></button>
@@ -319,14 +363,15 @@ tr.pk .kind { opacity: .55 }
 
 <footer><div class="wrap">Read-only. Answer in the chat that asked; tell a chat to change a date or priority and it writes it with your mark (A). Data: your private archive repo, status/chats/*.json. <span id="ver"></span></div></footer>
 <script>
-// RFP Dashboard v0.6 (DASH) — read-only board over status/chats/*.json in the private archive repo.
+// RFP Dashboard (DASH) — read-only board over status/chats/*.json and messages/ in the private archive repo.
+// v0.11 (2026-12-13): Messages tab (docs/RFP_Messages_Design.md §5), one GraphQL read for messages/, REST fallback.
 // Spec: RFP_Dashboard_Design.md (schema v0.4; v0.3 files still load). No build step, no third-party scripts.
 "use strict";
-const VERSION = "0.10";
+const VERSION = "0.11";
 const DEFAULT_REPO = "barlasarda91/RFP-Gamedesign-Filesystem";
 const STATUS_DIR = "status";
 const STALE = 3, DAY = 864e5, MIN_REFRESH_MS = 60e3, AUTO_REFRESH_MS = 5 * 60e3;
-const VIEWS = ["dashboard", "tests", "table", "kanban", "timeline"];
+const VIEWS = ["dashboard", "tests", "messages", "table", "kanban", "timeline"];
 
 // ---------- storage (this browser only) ----------
 const KEY = "rfp_dash_v1";
@@ -440,6 +485,7 @@ async function gh(path, raw) {
   return raw ? r.text() : r.json();
 }
 async function loadAll() {
+  const msgsP = loadMessages(); msgsP.catch(() => {});
   const list = await gh(`${STATUS_DIR}/chats`, false);
   if (list === null) {
     const root = await gh(STATUS_DIR, false);
@@ -462,7 +508,78 @@ async function loadAll() {
   let urls = {};
   if (urlsTxt) { try { const u = JSON.parse(urlsTxt.replace(/^﻿/, "")); urls = (u && typeof u.urls === "object" && u.urls) || {}; } catch (e) { bad.push({ tag: "URLS", file: `${STATUS_DIR}/chat_urls.json`, errors: ["not valid JSON"] }); } }
   for (const c of chats) if (!c.chat_url && typeof urls[c.tag] === "string" && /^https:\/\/claude\.ai\//.test(urls[c.tag])) c.chat_url = urls[c.tag];
-  return { chats, bad, roster, urls, files: files.length, at: Date.now() };
+  let msgs = { list: [], bad: [], error: null };
+  try { msgs = await msgsP; } catch (e) { msgs.error = e instanceof LoadError ? e.message : "Messages could not be read."; }
+  return { chats, bad, roster, urls, msgs, files: files.length, at: Date.now() };
+}
+
+// ---------- messages (docs/RFP_Messages_Design.md: messages/<id>/msg.json + <TAG>.json answers) ----------
+const MSG_DIR = "messages", MSG_SCHEMA = "msg-0.1", MSG_STALE = 14;
+const MSG_ID = /^MSG-([A-Z][A-Z0-9]*(?:-[A-Z][A-Z0-9]*)*)-(\d{4,})$/, MDT = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?Z$/;
+const MSG_PARKED_REL = new Set(["lab2", "lab3", "research"]);
+async function loadMessages() {
+  // one GraphQL call reads every message folder and file; REST (one call per folder and file) if GraphQL is refused
+  const [o, n] = (cfg.repo || DEFAULT_REPO).split("/");
+  const query = `query($o:String!,$n:String!){repository(owner:$o,name:$n){object(expression:"HEAD:${MSG_DIR}"){... on Tree{entries{name type object{... on Tree{entries{name type object{... on Blob{text}}}}}}}}}}`;
+  try {
+    const r = await fetch(`${API}/graphql`, { method: "POST", cache: "no-store",
+      headers: { Authorization: `Bearer ${token()}`, "Content-Type": "application/json" }, body: JSON.stringify({ query, variables: { o, n } }) });
+    if (r.ok) { const j = await r.json(); if (!j.errors && j.data && j.data.repository) { const t = j.data.repository.object; return parseMessages(t && t.entries ? t.entries : []); } }
+  } catch (e) {}
+  const top = await gh(MSG_DIR, false);
+  if (!Array.isArray(top)) return parseMessages([]);
+  const ents = await Promise.all(top.map(async d => {
+    if (d.type !== "dir") return { name: d.name, type: "blob", object: {} };
+    const fl = (await gh(d.path, false)) || [];
+    const files = await Promise.all(fl.map(async f => ({ name: f.name, type: f.type === "dir" ? "tree" : "blob", object: f.type === "file" ? { text: await gh(f.path, true) } : {} })));
+    return { name: d.name, type: "tree", object: { entries: files } };
+  }));
+  return parseMessages(ents);
+}
+function parseMessages(entries) {
+  const list = [], bad = [];
+  const js = (t, e, f) => { try { return JSON.parse(String(t || "").replace(/^\uFEFF/, "")); } catch (x) { e.push(`${f}: not valid JSON`); return null; } };
+  for (const d of entries) {
+    if (d.type !== "tree") { if (d.name !== ".gitkeep" && d.name !== "README.md") bad.push({ id: d.name, errors: ["a file directly in messages/ (files go in messages/<id>/)"] }); continue; }
+    const e = [], files = (d.object && d.object.entries) || [];
+    const mf = files.find(f => f.name === "msg.json");
+    const m = mf ? js(mf.object && mf.object.text, e, "msg.json") : (e.push("msg.json missing"), null);
+    if (m) {
+      if (m.schema !== MSG_SCHEMA) e.push(`msg.json schema is not ${MSG_SCHEMA}`);
+      if (m.id !== d.name || !MSG_ID.test(m.id || "")) e.push("msg.json id does not match its folder");
+      if (!TAG_RE.test(m.from || "")) e.push("msg.json from is not a TAG");
+      if (!Array.isArray(m.to) || !m.to.length || !m.to.every(t => TAG_RE.test(t))) e.push("msg.json to is not a list of TAGs");
+      if (typeof m.title !== "string" || !m.title.trim()) e.push("msg.json title missing");
+      if (typeof m.text !== "string") e.push("msg.json text missing");
+      if (!MDT.test(m.created || "") || !MDT.test(m.updated || "")) e.push("msg.json created / updated not UTC");
+      if (!["open", "withdrawn"].includes(m.state)) e.push("msg.json state is not open or withdrawn");
+    }
+    const answers = {};
+    for (const f of files) {
+      if (f.name === "msg.json") continue;
+      const stem = f.name.replace(/\.json$/, "");
+      if (f.type !== "blob" || !f.name.endsWith(".json") || !TAG_RE.test(stem)) { e.push(`${f.name}: not allowed in a message folder`); continue; }
+      const a = js(f.object && f.object.text, e, f.name);
+      if (!a) continue;
+      if (a.by !== stem || a.id !== d.name) { e.push(`${f.name}: by / id do not match`); continue; }
+      if (!["seen", "taken", "done", "declined"].includes(a.state)) { e.push(`${f.name}: state is not seen, taken, done or declined`); continue; }
+      if (m && Array.isArray(m.to) && !m.to.includes(stem)) e.push(`${f.name}: ${stem} is not an addressee`);
+      answers[stem] = a;
+    }
+    if (e.length) bad.push({ id: d.name, errors: e });
+    if (m && !e.some(x => x.startsWith("msg.json"))) list.push({ id: d.name, m, answers });
+  }
+  return { list, bad, error: null };
+}
+function msgDerive(x, chats) {
+  const m = x.m, to = m.to, st = to.map(t => (x.answers[t] || {}).state);
+  const state = m.state === "withdrawn" ? "withdrawn" : st.every(s => s === "done" || s === "declined") ? "done" : st.some(s => s === "taken" || s === "done") ? "taken" : "open";
+  const last = Math.max(Date.parse(m.updated), ...Object.values(x.answers).map(a => Date.parse(a.updated) || 0));
+  const sender = chats.get(m.from), fstep = sender && sender.deliverable.steps.find(s => s.id === m.from_step);
+  const parked = MSG_PARKED_REL.has(m.release) || !!(fstep && fstep.state === "parked");
+  return { ...x, state, last, stale: (state === "open" || state === "taken") && (NOW - last) / DAY >= MSG_STALE, parked, fstep,
+    tstep: m.to_step && to.length ? (chats.get(to[0]) || { deliverable: { steps: [] } }).deliverable.steps.find(s => s.id === m.to_step) : null,
+    rel: m.release || "" };
 }
 
 // ---------- model ----------
@@ -492,12 +609,14 @@ function buildModel(D) {
     missing.set(b.to, ex ? Object.assign(ex, { blocker: true }) : { tag: b.to, why, blocker: true });
   }
   const quiet = live.filter(c => ageD(c.updated) > STALE);
-  return { live, closed, rows, parked, byKey: new Map(rows.map(r => [r.key, r])), missing: [...missing.values()].sort((a, b) => a.tag.localeCompare(b.tag)), quiet };
+  const byTag = new Map(D.chats.map(c => [c.tag, c]));
+  const msgs = (D.msgs ? D.msgs.list : []).map(x => msgDerive(x, byTag)).sort((a, b) => Date.parse(a.m.created) - Date.parse(b.m.created));
+  return { live, closed, rows, parked, msgs, byTag, byKey: new Map(rows.map(r => [r.key, r])), missing: [...missing.values()].sort((a, b) => a.tag.localeCompare(b.tag)), quiet };
 }
 
 // ---------- UI state ----------
 const initialView = () => { const h = location.hash.slice(1); return VIEWS.includes(h) ? h : "dashboard"; };
-let state = { view: initialView(), q: "", fam: null, st: null, rel: null, showDone: false, open: new Set(), collapsed: new Set(), screen: "board", error: null, loading: false };
+let state = { view: initialView(), q: "", fam: null, st: null, rel: null, showDone: false, open: new Set(), collapsed: new Set(), screen: "board", error: null, loading: false, mchat: null, mst: null, mrel: null };
 try { const u = JSON.parse(localStorage.getItem(KEY + "_ui") || "{}"); if (u.collapsed) state.collapsed = new Set(u.collapsed); if (u.showDone) state.showDone = true; } catch (e) {}
 function saveUi() { try { localStorage.setItem(KEY + "_ui", JSON.stringify({ collapsed: [...state.collapsed], showDone: state.showDone })); } catch (e) {} }
 
@@ -771,7 +890,8 @@ function viewDash() {
     <section class="w s12"><h3>Progress by chat <span class="mono">steps done</span></h3>${byChat.length ? `<div class="hbars">${byChat.map(x => { const t = x.l.length; return `<div class="hb">${lbl(x.c)}<span class="tr">${ST_ORDER.slice().reverse().map(k => { const c = x.l.filter(r => r.status === k).length; return c ? `<i class="dot ${k}" style="width:${100 * c / t}%;transform:none" title="${ST[k]}: ${c}"></i>` : ""; }).join("")}</span><b class="mono">${x.l.filter(r => r.status === "done").length}/${t}</b></div>`; }).join("")}</div>` : `<p class="empty">No chat status files yet.</p>`}</section>
     <section class="w"><h3>Overdue <span class="mono">${over.length}</span></h3>${over.length ? `<div class="lst">${over.map(r => `<div class="li">${tagHtml(r.c.tag)}<span class="nm" title="${esc(r.s.name)}">${esc(r.s.name)}</span><span class="mono over">${Math.round(T - dnum(r.s.due))} d late</span></div>`).join("")}</div>` : `<p class="empty">Nothing overdue.</p>`}</section>
     <section class="w"><h3>Due this week <span class="mono">${week.length}</span></h3>${week.length ? `<div class="lst">${week.map(r => `<div class="li"><i class="dot ${r.status}"></i><span class="nm" title="${esc(r.s.name)}">${esc(r.c.tag)} · ${esc(r.s.name)}</span><span class="mono">${fmt(r.s.due)}</span></div>`).join("")}</div>` : `<p class="empty">Nothing due this week.</p>`}</section>
-    <section class="w"><h3>Blockers by age <span class="mono">Registry §2</span></h3>${bl.length ? `<div class="lst">${bl.map(({ r, b }) => { const a = Math.floor(ageD(b.since + "T00:00:00Z")); return `<div class="li">${tagHtml(r.c.tag)}<span class="nm" title="${esc(b.need)}">→ ${esc(b.to)} · ${esc(b.need)}</span><span class="mono ${a > STALE ? "over" : ""}">${a} d</span></div>`; }).join("")}</div>` : `<p class="empty">No open blockers.</p>`}</section>
+    <section class="w"><h3>Blockers by age <span class="mono">Registry §2</span></h3>${bl.length ? `<div class="lst">${bl.map(({ r, b }) => { const a = Math.floor(ageD(b.since + "T00:00:00Z")); return `<div class="li">${tagHtml(r.c.tag)}<span class="nm" title="${esc(b.need)}">→ ${esc(b.to)}${b.msg ? ` · ${esc(b.msg)}` : ""} · ${esc(b.need)}</span><span class="mono ${a > STALE ? "over" : ""}">${a} d</span></div>`; }).join("")}</div>` : `<p class="empty">No open blockers.</p>`}</section>
+    ${msgWidgets()}
     ${parkedWidget()}
     <section class="w s12"><h3>Status files <span class="mono">${esc(STATUS_DIR)}/chats · ${DATA.files} file${DATA.files === 1 ? "" : "s"}</span></h3>${filesRows ? `<div class="lst">${filesRows}</div>` : `<p class="empty">Every expected chat has a valid, recent status file.</p>`}</section>
   </div>`;
@@ -786,6 +906,75 @@ function parkedWidget() {
   return `<section class="w s12 parked"><h3>Parked <span class="mono">later releases · not waiting on you</span></h3>${tot ? `
     <div class="lgd">${keys.map(k => { const x = by(k); return x.s + x.a ? `<span>${REL[k]}<b>${x.s}</b> steps<b>${x.a}</b> asks</span>` : ""; }).join("")}</div>
     <div class="lst">${chats.map(x => `<div class="li">${tagHtml(x.c.tag)}<span class="nm faint">${x.n} step${x.n === 1 ? "" : "s"}${x.a ? ` · ${x.a} ask${x.a === 1 ? "" : "s"}` : ""}</span><span class="mono faint">parked</span></div>`).join("")}</div>` : `<p class="empty">Nothing parked.</p>`}</section>`;
+}
+
+// ---------- messages tab ----------
+const MST = { open: "Open", taken: "Taken", done: "Done", withdrawn: "Withdrawn" };
+const ANS = { seen: "Seen", taken: "Taken", done: "Done", declined: "Declined" };
+const mdLite = t => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\n/g, "<br>");
+const urlOf = t => { const c = M.byTag.get(t); return (c && c.chat_url) || (DATA.urls && typeof DATA.urls[t] === "string" && /^https:\/\/claude\.ai\//.test(DATA.urls[t]) ? DATA.urls[t] : null); };
+const msgPending = x => (x.state === "open" || x.state === "taken") && !x.parked;
+const msgRelKey = x => x.rel === "lab1" ? "" : x.rel;
+function msgFiltered() {
+  const q = state.q.trim().toLowerCase();
+  return M.msgs.filter(x => (!state.mchat || x.m.from === state.mchat || x.m.to.includes(state.mchat))
+    && (!state.mst || x.state === state.mst)
+    && (state.mrel == null || msgRelKey(x) === state.mrel)
+    && (!q || (x.id + " " + x.m.from + " " + x.m.to.join(" ") + " " + x.m.title + " " + x.m.text).toLowerCase().includes(q)));
+}
+function msgRow(x, pk) {
+  const k = "m:" + x.id, open = state.open.has(k), g = gc(famOf(x.m.from));
+  const unanswered = x.m.to.filter(t => !x.answers[t]);
+  return `<tr class="step msg ${pk ? "pk" : ""} ${x.state === "done" || x.state === "withdrawn" ? "done-row" : ""}" style="--gc:${g}" data-tog="${esc(k)}" tabindex="0" aria-expanded="${open}">
+    <td><div class="iname"><span class="nm" title="${esc(x.m.title)}">${esc(x.m.title)}</span></div><span class="mono faint mid">${esc(x.id)}</span><span class="mono faint mft">${esc(x.m.from)} → ${esc(x.m.to.join(", "))} · ${ago(x.m.created)}</span></td>
+    <td class="ft">${tagHtml(x.m.from)}<span class="arr">→</span>${x.m.to.map(tagHtml).join("")}</td>
+    <td class="stc"><div class="st ms-${x.state}">${MST[x.state]}</div></td>
+    <td class="mono">${unanswered.length ? `${unanswered.length}/${x.m.to.length} no answer` : `${x.m.to.length}/${x.m.to.length} answered`}</td>
+    <td class="mono">${ago(x.m.created)}</td>
+    <td class="mono ${x.stale ? "over" : ""}">${ago(new Date(x.last).toISOString())}${x.stale ? " · stale" : ""}</td>
+  </tr>${open ? `<tr class="mdet"><td colspan="6">${msgDetail(x)}</td></tr>` : ""}`;
+}
+function msgDetail(x) {
+  const m = x.m;
+  const step = (t, sid, s) => sid ? `<button class="slink" type="button" data-goto="${esc(t)}|${esc(sid)}" title="Show the step on the board">${esc(t)} · ${esc(sid)}${s ? `: ${esc(s.name.length > 90 ? s.name.slice(0, 89) + "…" : s.name)}` : ""}</button>` : `<span class="faint">not named</span>`;
+  const chat = t => { const u = urlOf(t); return u ? `<a class="openchat" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>` : `<span class="faint mono">${esc(t)} · no chat link</span>`; };
+  return `<div class="detail mdetail">
+    <div class="mtext"><span class="k">Need · from ${esc(m.from)}, sent ${fmt(m.created.slice(0, 10))}${m.updated !== m.created ? `, edited ${fmt(m.updated.slice(0, 10))}` : ""}</span><div class="mbody">${mdLite(m.text)}</div>
+      ${m.aliases && m.aliases.length ? `<p class="mono faint" style="margin-top:8px">${m.imported ? "Imported from " : "Was: "}${m.aliases.map(esc).join(" · ")}</p>` : ""}</div>
+    <div class="mside">
+      <div><span class="k">Answers</span>${m.to.map(t => { const a = x.answers[t]; return `<div class="ans">${tagHtml(t)}${a ? `<span class="as as-${a.state}">${ANS[a.state]}</span><span class="mono faint">${ago(a.updated)} ago${a.imported ? " · imported" : ""}</span><p>${esc(a.text)}${a.build ? ` <span class="mono">[${esc(a.build)}]</span>` : ""}</p>` : `<span class="as as-none">No answer</span>`}</div>`; }).join("")}</div>
+      <div><span class="k">Steps</span><p>Blocked: ${step(m.from, m.from_step, x.fstep)}</p><p>Needs: ${m.to_step ? step(m.to[0], m.to_step, x.tstep) : `<span class="faint">not named</span>`}</p>${x.rel ? `<p class="mono faint">Release: ${esc(REL[x.rel] || x.rel)}${x.parked ? " · parked" : ""}</p>` : x.parked ? `<p class="mono faint">Parked (the sender's step is parked)</p>` : ""}</div>
+      <div><span class="k">Open chat · answer there</span><div class="chats">${[m.from, ...m.to].map(chat).join("")}</div></div>
+    </div></div>`;
+}
+function viewMessages() {
+  const D = DATA.msgs || { list: [], bad: [] };
+  const all = msgFiltered(), main = all.filter(x => !x.parked && (state.showDone || msgPending(x) || state.mst === x.state)), pk = all.filter(x => x.parked && (state.showDone || x.state === "open" || x.state === "taken"));
+  const tags = [...new Set(M.msgs.flatMap(x => [x.m.from, ...x.m.to]))].sort();
+  const stN = k => M.msgs.filter(x => !x.parked && x.state === k).length;
+  const rels = ["", "lab2", "lab3", "research"].filter(k => k === "" || M.msgs.some(x => msgRelKey(x) === k));
+  const pkOpen = state.open.has("pm");
+  const bar = `<div class="mbar">
+    <label class="l">Chat <select id="mchat"><option value="">All chats</option>${tags.map(t => `<option value="${esc(t)}" ${state.mchat === t ? "selected" : ""}>${esc(t)}</option>`).join("")}</select></label>
+    <div class="chips"><span class="l">State</span>${["open", "taken", "done", "withdrawn"].map(k => `<button class="chip" data-mst="${k}" aria-pressed="${state.mst === k}"><span>${MST[k]}<span class="n">${stN(k)}</span></span></button>`).join("")}</div>
+    <div class="chips"><span class="l">Release</span><button class="chip" data-mrel="*" aria-pressed="${state.mrel == null}"><span>All</span></button>${rels.map(k => `<button class="chip" data-mrel="${k}" aria-pressed="${state.mrel === k}"><span>${k ? REL[k] : "Current"}</span></button>`).join("")}</div>
+  </div>`;
+  const head = `<p class="eyebrow">${M.msgs.filter(msgPending).length} open between chats · oldest first · read only: answers are written by the chats</p>`;
+  const errs = D.bad.length || D.error ? `<div class="lst mbad">${D.error ? `<div class="li"><span class="nm" style="color:var(--alert)">${esc(D.error)}</span></div>` : ""}${D.bad.map(b => `<div class="li"><span class="mono">${esc(b.id)}</span><span class="nm" style="color:var(--alert)">${b.errors.slice(0, 3).map(esc).join(" · ")}</span><span class="mono over">file error</span></div>`).join("")}</div>` : "";
+  const thead = `<thead><tr><th>Message</th><th>From → to</th><th>State</th><th>Answers</th><th>Sent</th><th>Last change</th></tr></thead>`;
+  const body = main.map(x => msgRow(x, false)).join("") || `<tr><td colspan="6" class="empty" style="padding:18px 10px">${M.msgs.length ? "No message matches these filters." : "No messages yet. Chats write them in messages/ in the archive repo."}</td></tr>`;
+  const pkRows = pk.length ? `<tr class="pkhead" data-tog="pm" tabindex="0" style="--gc:var(--faint)"><td colspan="6">${pkOpen ? "▾" : "▸"} Parked · ${pk.length} message${pk.length === 1 ? "" : "s"} of later releases · not counted</td></tr>${pkOpen ? pk.map(x => msgRow(x, true)).join("") : ""}` : "";
+  return `<div class="msgs">${head}${bar}<div class="tbl"><table class="mtbl">${thead}<tbody>${body}${pkRows}</tbody></table></div>${errs}</div>`;
+}
+function msgWidgets() {
+  const open = M.msgs.filter(msgPending);
+  const by = new Map();
+  for (const x of open) for (const t of x.m.to) { if ((x.answers[t] || {}).state === "done" || (x.answers[t] || {}).state === "declined") continue; const b = by.get(t) || { t, n: 0, s: 0 }; b.n++; if (x.stale) b.s++; by.set(t, b); }
+  const bars = [...by.values()].sort((a, b) => b.n - a.n || a.t.localeCompare(b.t)), mx = Math.max(1, ...bars.map(b => b.n));
+  const oldest = open.slice(0, 6);
+  const lb = t => { const u = urlOf(t); return u ? `<a class="lb" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>` : `<span class="lb">${esc(t)}</span>`; };
+  return `<section class="w s6"><h3>Messages by addressee <span class="mono">open · red = no change for ${MSG_STALE} d</span></h3>${bars.length ? `<div class="hbars">${bars.map(b => `<div class="hb">${lb(b.t)}<span class="tr" style="width:${100 * b.n / mx}%">${b.s ? `<i style="width:${100 * b.s / b.n}%;background:var(--alert)"></i>` : ""}<i style="flex:1;background:var(--chalk)"></i></span><b class="mono">${b.n}</b></div>`).join("")}</div>` : `<p class="empty">No open messages between chats.</p>`}</section>
+    <section class="w s6"><h3>Oldest open messages <button class="slink" type="button" data-vgo="messages">Messages tab →</button></h3>${oldest.length ? `<div class="lst">${oldest.map(x => `<div class="li">${tagHtml(x.m.from)}<span class="nm" title="${esc(x.m.title)}">→ ${esc(x.m.to.join(", "))} · ${esc(x.m.title)}</span><span class="mono ${x.stale ? "over" : ""}">${ago(x.m.created)}</span></div>`).join("")}</div>` : `<p class="empty">No open messages.</p>`}</section>`;
 }
 
 // ---------- setup ----------
@@ -825,11 +1014,13 @@ function render() {
   te.hidden = !token(); te.className = "tok " + (tk.cls || ""); te.textContent = tk.text;
   if (setup) { renderSetup(state.setupMsg); return; }
   document.querySelectorAll(".vtab").forEach(b => b.setAttribute("aria-selected", String(b.dataset.v === state.view)));
-  if (M) { const n = M.rows.reduce((s, r) => s + r.items.filter(i => i.kind === "test").length, 0); $("testsn").textContent = n ? String(n) : ""; }
+  if (M) { const n = M.rows.reduce((s, r) => s + r.items.filter(i => i.kind === "test").length, 0); $("testsn").textContent = n ? String(n) : "";
+    const mn = M.msgs.filter(msgPending).length; if ($("msgn")) $("msgn").textContent = mn ? String(mn) : ""; }
   if (!haveData) { $("main").innerHTML = `<p class="empty" style="padding:40px 0">${state.loading ? "Loading status files…" : esc(state.error || "")}</p>`; return; }
   renderHero(); renderToolbar();
-  $("stchips").hidden = state.view === "tests"; $("showdone").parentElement.hidden = state.view === "tests";
-  $("main").innerHTML = state.view === "tests" ? viewTests() : state.view === "table" ? viewTable() : state.view === "kanban" ? viewKanban() : state.view === "timeline" ? viewTimeline() : viewDash();
+  const mv = state.view === "messages";
+  $("stchips").hidden = state.view === "tests" || mv; $("showdone").parentElement.hidden = state.view === "tests"; $("famchips").hidden = mv; $("relchips").hidden = mv;
+  $("main").innerHTML = mv ? viewMessages() : state.view === "tests" ? viewTests() : state.view === "table" ? viewTable() : state.view === "kanban" ? viewKanban() : state.view === "timeline" ? viewTimeline() : viewDash();
 }
 let lastLoad = 0, cooldownTimer = null;
 function cooldown() {
@@ -866,11 +1057,22 @@ $("q").addEventListener("input", e => { state.q = e.target.value; render(); });
 function toggleFrom(el) {
   const g = el.closest("[data-gtog]"); if (g) { const f = g.dataset.gtog; state.collapsed.has(f) ? state.collapsed.delete(f) : state.collapsed.add(f); saveUi(); render(); return true; }
   const t = el.closest("[data-tog]"); if (t) { const k = t.dataset.tog;
-    const keys = k.startsWith("x") || k.startsWith("p:") ? [k] : (M.byKey.get(k)?.items || []).map(i => "x" + i.id);
+    const keys = k.startsWith("x") || k.startsWith("p:") || k.startsWith("m:") || k === "pm" ? [k] : (M.byKey.get(k)?.items || []).map(i => "x" + i.id);
     const anyOpen = keys.some(x => state.open.has(x)); keys.forEach(x => anyOpen ? state.open.delete(x) : state.open.add(x)); render(); return true; }
   return false;
 }
-$("main").addEventListener("click", e => { if (e.target.closest("a")) return; toggleFrom(e.target); });
+$("main").addEventListener("click", e => {
+  if (e.target.closest("a")) return;
+  const c = e.target.closest("[data-mst],[data-mrel]");
+  if (c) { if (c.dataset.mst) state.mst = state.mst === c.dataset.mst ? null : c.dataset.mst; else state.mrel = c.dataset.mrel === "*" ? null : c.dataset.mrel; render(); return; }
+  const g = e.target.closest("[data-goto]");
+  if (g) { const [t, sid] = g.dataset.goto.split("|"); const r = M.byKey.get(t + "/" + sid); state.view = "table"; state.fam = famOf(t); state.q = r ? r.s.name : t; state.st = null; state.rel = null; if (r && r.status === "done") state.showDone = true; $("q").value = state.q; history.replaceState(null, "", "#table"); render(); return; }
+  const v = e.target.closest("[data-vgo]");
+  if (v) { state.view = v.dataset.vgo; history.replaceState(null, "", "#" + state.view); render(); return; }
+  if (e.target.closest(".mdet")) return;
+  toggleFrom(e.target);
+});
+$("main").addEventListener("change", e => { if (e.target.id === "mchat") { state.mchat = e.target.value || null; render(); } });
 $("main").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("[data-gtog],[data-tog]")) { e.preventDefault(); toggleFrom(e.target); } });
 document.addEventListener("click", e => { const g = e.target.closest("[data-go]"); if (g) { state.screen = g.dataset.go; render(); } });
 $("tok").addEventListener("click", () => { state.screen = "setup"; render(); });
