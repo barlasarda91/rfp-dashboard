@@ -1,6 +1,6 @@
 {
  "schema": "0.4",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -22,26 +22,6 @@
   "suggest": "https://discord.gg/gtA2TsuSJd"
  },
  "features": [
-  {
-   "id": "inbox",
-   "name": "In-game inbox and newsroom",
-   "line": "An FM-style inbox on the home screen: news from every RFP system, and decisions you answer. The lead story is always the most urgent one.",
-   "system": "Menus & home",
-   "stage": "dev",
-   "chip": "testing",
-   "leads": [],
-   "votes": 0
-  },
-  {
-   "id": "board-transfers",
-   "name": "Boards that steer AI transfers",
-   "line": "Each AI club buys, sells, loans and renews the way its board wants.",
-   "system": "Boards",
-   "stage": "dev",
-   "chip": "testing",
-   "leads": [],
-   "votes": 1
-  },
   {
    "id": "xg",
    "name": "Real-world xG",
@@ -148,6 +128,16 @@
    "line": "More room in the menu, and the home background and panels in the RFP look.",
    "system": "Menus & home",
    "stage": "released",
+   "chip": null,
+   "leads": [],
+   "votes": 0
+  },
+  {
+   "id": "inbox",
+   "name": "In-game inbox and newsroom",
+   "line": "An FM-style inbox on the home screen: news from every RFP system, and decisions you answer. The lead story is always the most urgent one.",
+   "system": "Menus & home",
+   "stage": "design",
    "chip": null,
    "leads": [],
    "votes": 0
@@ -403,11 +393,21 @@
    "votes": 0
   },
   {
+   "id": "board-transfers",
+   "name": "Boards that steer AI transfers",
+   "line": "Each AI club buys, sells, loans and renews the way its board wants.",
+   "system": "Boards",
+   "stage": "design",
+   "chip": null,
+   "leads": [],
+   "votes": 1
+  },
+  {
    "id": "board-change",
    "name": "Boards change",
    "line": "Elections, takeovers and trustee periods change a club's board mid-career.",
    "system": "Boards",
-   "stage": "future",
+   "stage": "next",
    "chip": null,
    "leads": [],
    "votes": 0
@@ -707,7 +707,7 @@
    "name": "Coaches move between clubs",
    "line": "Coaches are hired and sacked across the league, not only at your club.",
    "system": "Boards",
-   "stage": "future",
+   "stage": "next",
    "chip": null,
    "leads": [],
    "votes": 0
@@ -1074,7 +1074,7 @@
    "name": "How the game keeps mail and news",
    "line": "Where the base game stores its messages and news, so RFP news can sit beside them.",
    "system": "Menus & home",
-   "stage": "research",
+   "stage": "researched",
    "chip": null,
    "leads": [
     "In-game inbox and newsroom",
@@ -1148,7 +1148,7 @@
    "name": "How real clubs scout",
    "line": "Scouting departments, assignments and reports at real clubs, as the model for RFP's scouting.",
    "system": "Transfers & scouting",
-   "stage": "research",
+   "stage": "researched",
    "chip": null,
    "leads": [
     "Recruitment, scouting and talks screens"
