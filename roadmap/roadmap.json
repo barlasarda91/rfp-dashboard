@@ -33,6 +33,16 @@
    "votes": 1
   },
   {
+   "id": "injury-model",
+   "name": "Injuries for every club, from real data",
+   "line": "AI clubs get injured too. Match and training injuries with types and lengths from elite-football data; your medical staff change the odds.",
+   "system": "Injuries",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 1
+  },
+  {
    "id": "xg",
    "name": "Real-world xG",
    "line": "Expected goals and post-shot xG from a model trained on real shots.",
@@ -87,6 +97,46 @@
    "name": "Player Profile",
    "line": "One profile screen for any player: header, career history, values and what your scouts know.",
    "system": "Menus & home",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 0
+  },
+  {
+   "id": "smarter-calendar",
+   "name": "Smarter calendar",
+   "line": "Master League advances until something needs you: your matches, decisions waiting for an answer and big events, and at least every 3 days.",
+   "system": "Foundation",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 1
+  },
+  {
+   "id": "hidden-traits",
+   "name": "Hidden personality traits",
+   "line": "Every player carries personality traits you never see as numbers, shaping how he behaves away from the pitch.",
+   "system": "Player ratings",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 0
+  },
+  {
+   "id": "goal-celebrations",
+   "name": "Pick your goal celebration",
+   "line": "After your team scores, pick the scorer's celebration with a button combination, from any celebration in the game.",
+   "system": "Match AI & simulation",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 0
+  },
+  {
+   "id": "written-match-reports",
+   "name": "Written match reports",
+   "line": "After every match you play, a newspaper-style report of the game arrives in your inbox.",
+   "system": "Match stats",
    "stage": "dev",
    "chip": "testing",
    "leads": [],
@@ -377,7 +427,7 @@
    "name": "Club departments and facilities",
    "line": "Academy, scouting, medical, training, stadium and more: fund them, build them up over real build times, or watch them decline.",
    "system": "Club economy",
-   "stage": "future",
+   "stage": "design",
    "chip": null,
    "leads": [],
    "votes": 0
@@ -387,7 +437,7 @@
    "name": "Debt, financial rules and AI budgets",
    "line": "Debt has consequences, UEFA-style rules bite, and AI clubs only buy what they can afford.",
    "system": "Club economy",
-   "stage": "future",
+   "stage": "design",
    "chip": null,
    "leads": [],
    "votes": 0
@@ -427,20 +477,10 @@
    "name": "Your job on the line",
    "line": "Your board sets objectives and judges you on the same model; a new board recruits differently.",
    "system": "Boards",
-   "stage": "future",
+   "stage": "design",
    "chip": null,
    "leads": [],
    "votes": 0
-  },
-  {
-   "id": "injury-model",
-   "name": "Injuries for every club, from real data",
-   "line": "AI clubs get injured too. Match and training injuries with types and lengths from elite-football data; your medical staff change the odds.",
-   "system": "Injuries",
-   "stage": "future",
-   "chip": null,
-   "leads": [],
-   "votes": 1
   },
   {
    "id": "rehab",
@@ -683,21 +723,11 @@
    "votes": 0
   },
   {
-   "id": "smarter-calendar",
-   "name": "Smarter calendar",
-   "line": "Master League advances until something needs you: your matches, decisions waiting for an answer and big events, and at least every 3 days.",
-   "system": "Foundation",
-   "stage": "design",
-   "chip": null,
-   "leads": [],
-   "votes": 1
-  },
-  {
    "id": "user-sacking",
    "name": "You can be sacked any day",
    "line": "Your board can sack you on any date; the vanilla dismissal scenes are gone and job offers arrive within days.",
    "system": "Boards",
-   "stage": "future",
+   "stage": "design",
    "chip": null,
    "leads": [],
    "votes": 0
@@ -913,7 +943,7 @@
    "name": "What the abilities do",
    "line": "Where every ability lives and how abilities feed into a match. First pass done.",
    "system": "Player ratings",
-   "stage": "researched",
+   "stage": "research",
    "chip": null,
    "leads": [
     "Scouted, fuzzy ratings",
@@ -1136,7 +1166,7 @@
    "name": "How the base game scouts players",
    "line": "What scouts find, how fast, and which parts of it RFP can take over.",
    "system": "Transfers & scouting",
-   "stage": "researched",
+   "stage": "research",
    "chip": null,
    "leads": [
     "Recruitment, scouting and talks screens"
@@ -1148,7 +1178,7 @@
    "name": "How real clubs scout",
    "line": "Scouting departments, assignments and reports at real clubs, as the model for RFP's scouting.",
    "system": "Transfers & scouting",
-   "stage": "researched",
+   "stage": "research",
    "chip": null,
    "leads": [
     "Recruitment, scouting and talks screens"
@@ -1177,6 +1207,18 @@
    "chip": null,
    "leads": [
     "Smarter on-ball decisions"
+   ],
+   "votes": 0
+  },
+  {
+   "id": "r-money-rules",
+   "name": "Real financial rules and debt crises",
+   "line": "How real financial rules, fines and club debt crises played out, as the model for RFP's money rules.",
+   "system": "Club economy",
+   "stage": "research",
+   "chip": null,
+   "leads": [
+    "Debt, financial rules and AI budgets"
    ],
    "votes": 0
   }
