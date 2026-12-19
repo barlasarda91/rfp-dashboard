@@ -1,6 +1,6 @@
 {
  "schema": "0.4",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -111,6 +111,16 @@
    "chip": "testing",
    "leads": [],
    "votes": 1
+  },
+  {
+   "id": "talent-score",
+   "name": "Talent score",
+   "line": "One score per player in words, judged on what he does in his position, in place of OVR.",
+   "system": "Player ratings",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 0
   },
   {
    "id": "hidden-traits",
@@ -748,16 +758,6 @@
    "line": "Replies come at the pace of the other club's board and urgency; counter-offers, walk-aways, rival bids and deadline-day pressure.",
    "system": "Transfers & scouting",
    "stage": "design",
-   "chip": null,
-   "leads": [],
-   "votes": 0
-  },
-  {
-   "id": "talent-score",
-   "name": "Talent score",
-   "line": "One score per player in words, judged on what he does in his position, in place of OVR.",
-   "system": "Player ratings",
-   "stage": "future",
    "chip": null,
    "leads": [],
    "votes": 0
