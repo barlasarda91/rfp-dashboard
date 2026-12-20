@@ -33,16 +33,6 @@
    "votes": 1
   },
   {
-   "id": "injury-model",
-   "name": "Injuries for every club, from real data",
-   "line": "AI clubs get injured too. Match and training injuries with types and lengths from elite-football data; your medical staff change the odds.",
-   "system": "Injuries",
-   "stage": "dev",
-   "chip": "testing",
-   "leads": [],
-   "votes": 1
-  },
-  {
    "id": "xg",
    "name": "Real-world xG",
    "line": "Expected goals and post-shot xG from a model trained on real shots.",
@@ -481,6 +471,16 @@
    "chip": null,
    "leads": [],
    "votes": 0
+  },
+  {
+   "id": "injury-model",
+   "name": "Injuries for every club, from real data",
+   "line": "AI clubs get injured too. Match and training injuries with types and lengths from elite-football data; your medical staff change the odds.",
+   "system": "Injuries",
+   "stage": "design",
+   "chip": null,
+   "leads": [],
+   "votes": 1
   },
   {
    "id": "rehab",
