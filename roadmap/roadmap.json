@@ -1,6 +1,6 @@
 {
  "schema": "0.4",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -27,16 +27,6 @@
    "name": "Boards that steer AI transfers",
    "line": "Each AI club buys, sells, loans and renews the way its board wants.",
    "system": "Boards",
-   "stage": "dev",
-   "chip": "testing",
-   "leads": [],
-   "votes": 1
-  },
-  {
-   "id": "injury-model",
-   "name": "Injuries for every club, from real data",
-   "line": "AI clubs get injured too. Match and training injuries with types and lengths from elite-football data; your medical staff change the odds.",
-   "system": "Injuries",
    "stage": "dev",
    "chip": "testing",
    "leads": [],
@@ -481,6 +471,16 @@
    "chip": null,
    "leads": [],
    "votes": 0
+  },
+  {
+   "id": "injury-model",
+   "name": "Injuries for every club, from real data",
+   "line": "AI clubs get injured too. Match and training injuries with types and lengths from elite-football data; your medical staff change the odds.",
+   "system": "Injuries",
+   "stage": "design",
+   "chip": null,
+   "leads": [],
+   "votes": 1
   },
   {
    "id": "rehab",
