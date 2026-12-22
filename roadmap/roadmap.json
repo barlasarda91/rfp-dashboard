@@ -133,6 +133,16 @@
    "votes": 0
   },
   {
+   "id": "menu-motion",
+   "name": "Menus that move",
+   "line": "The highlight glides between rows, pages fade and slide, and long lists scroll with a feel of their own, with a switch to turn it all off.",
+   "system": "Menus & home",
+   "stage": "dev",
+   "chip": "testing",
+   "leads": [],
+   "votes": 0
+  },
+  {
    "id": "start-screens",
    "name": "RFP start and loading screens",
    "line": "A clean full-screen title screen and RFP wallpapers on the way to the menu.",
@@ -1104,7 +1114,7 @@
    "name": "How the game keeps mail and news",
    "line": "Where the base game stores its messages and news, so RFP news can sit beside them.",
    "system": "Menus & home",
-   "stage": "researched",
+   "stage": "research",
    "chip": null,
    "leads": [
     "In-game inbox and newsroom",
@@ -1219,6 +1229,30 @@
    "chip": null,
    "leads": [
     "Debt, financial rules and AI budgets"
+   ],
+   "votes": 0
+  },
+  {
+   "id": "r-ai-mentality",
+   "name": "How AI clubs raise their game",
+   "line": "Studying how AI clubs press, tire and change their approach during a match, and whether derbies and cup ties give them a hidden boost.",
+   "system": "Match AI & simulation",
+   "stage": "research",
+   "chip": null,
+   "leads": [
+    "Opponents with a tactical identity"
+   ],
+   "votes": 0
+  },
+  {
+   "id": "r-match-days",
+   "name": "Real match days and kick-off times",
+   "line": "How real leagues spread a round over several days and kick-off times, and how the game keeps them, so your league can play the same way.",
+   "system": "Foundation",
+   "stage": "research",
+   "chip": null,
+   "leads": [
+    "Smarter calendar"
    ],
    "votes": 0
   }
