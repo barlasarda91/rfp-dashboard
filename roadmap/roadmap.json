@@ -1,6 +1,6 @@
 {
  "schema": "0.4",
- "updated": "2026-12-21",
+ "updated": "2026-12-29",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -127,16 +127,6 @@
    "name": "Written match reports",
    "line": "After every match you play, a newspaper-style report of the game arrives in your inbox.",
    "system": "Match stats",
-   "stage": "dev",
-   "chip": "testing",
-   "leads": [],
-   "votes": 0
-  },
-  {
-   "id": "menu-motion",
-   "name": "Menus that move",
-   "line": "The highlight glides between rows, pages fade and slide, and long lists scroll with a feel of their own, with a switch to turn it all off.",
-   "system": "Menus & home",
    "stage": "dev",
    "chip": "testing",
    "leads": [],
@@ -861,6 +851,16 @@
    "chip": null,
    "leads": [],
    "votes": 1
+  },
+  {
+   "id": "menu-motion",
+   "name": "Menus that move",
+   "line": "The highlight glides between rows, pages fade and slide, and long lists scroll with a feel of their own, with a switch to turn it all off.",
+   "system": "Menus & home",
+   "stage": "design",
+   "chip": null,
+   "leads": [],
+   "votes": 0
   },
   {
    "id": "r-youth-growth",
