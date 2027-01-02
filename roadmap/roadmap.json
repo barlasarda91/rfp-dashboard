@@ -1,6 +1,6 @@
 {
  "schema": "0.4",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "systems": [
   "Menus & home",
   "Player ratings",
@@ -497,7 +497,7 @@
    "name": "Rehab and surgery",
    "line": "Serious injuries need surgery, and players come back through rehab.",
    "system": "Injuries",
-   "stage": "future",
+   "stage": "next",
    "chip": null,
    "leads": [],
    "votes": 1
